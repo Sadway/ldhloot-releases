@@ -1,0 +1,39 @@
+{
+  "_commentaire": "Poids et seuils de l'algorithme (ALGORITHME.md). Valeurs par défaut ; l'utilisateur peut les remplacer dans %APPDATA%\\LDHLoot\\regles.json (mêmes clés).",
+  "version": "2026-12-20",
+  "penalite_k": 0.15,
+  "gain_min_pct": 0.1,
+  "bonus_bis": 0.15,
+  "bis_obtenu_plus_bas": [0.15, 0.30],
+  "notes_wishlist": {"1": 1.0, "2": 0.6666666666666666, "3": 0.3333333333333333, "4": 0.0},
+  "poids_difficulte": {
+    "M": {"M": 1.0, "HM": 0.0, "NM": 0.0},
+    "HM": {"M": 1.0, "HM": 1.0, "NM": 0.0},
+    "NM": {"M": 1.0, "HM": 1.0, "NM": 1.0}
+  },
+  "reponses": {
+    "bis": "conseil:1",
+    "upgrade": "conseil:1",
+    "major upgrade": "conseil:1",
+    "minor upgrade": "conseil:1",
+    "offspé": "conseil:0.5",
+    "offspe": "conseil:0.5",
+    "off-spec": "conseil:0.5",
+    "transmo": "conseil:0",
+    "transmog": "conseil:0",
+    "butin bonus": "bonus",
+    "bonus loot": "bonus",
+    "butin personnel": "personnel",
+    "personal loot": "personnel",
+    "pass": "ignorer",
+    "passer": "ignorer",
+    "candidate is selecting response": "ignorer",
+    "offline or rclootcouncil not installed": "ignorer",
+    "le candidat n'a pas répondu": "ignorer"
+  },
+  "poids_butin_personnel": {"M": 1.0, "HM": 0.0, "NM": 0.0},
+  "poids_bonus_roll": 0.0,
+  "bonus_roll_bloque_meme_objet": true,
+  "poids_soiree": {"attribution": 1.0, "offspe": 0.5, "transmo": 0.0},
+  "objets": {}
+}

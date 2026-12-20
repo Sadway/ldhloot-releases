@@ -1,0 +1,6964 @@
+{
+ "format": 1,
+ "version": "2026-12-20T22:10:43Z",
+ "saison": "midnight-s2",
+ "nom": {
+  "fr": "Midnight, saison 2",
+  "en": "Midnight Season 2"
+ },
+ "source": "API Blizzard (Game Data : Journal, Item, Achievement, Playable Specialization) ; paliers et objets des trashs : Raidbots",
+ "pistes": {
+  "Champion": {
+   "nom": {
+    "fr": "Champion",
+    "en": "Champion"
+   },
+   "niveaux": [
+    292,
+    295,
+    298,
+    302,
+    305,
+    308
+   ]
+  },
+  "Hero": {
+   "nom": {
+    "fr": "Héros",
+    "en": "Hero"
+   },
+   "niveaux": [
+    305,
+    308,
+    311,
+    315,
+    318,
+    321
+   ]
+  },
+  "Myth": {
+   "nom": {
+    "fr": "Mythe",
+    "en": "Myth"
+   },
+   "niveaux": [
+    318,
+    321,
+    324,
+    328,
+    331,
+    334
+   ]
+  }
+ },
+ "chute": {
+  "NM": {
+   "1": {
+    "piste": "Champion",
+    "rang": 1,
+    "rang_max": 6,
+    "niveau": 292
+   },
+   "2": {
+    "piste": "Champion",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 295
+   },
+   "3": {
+    "piste": "Champion",
+    "rang": 3,
+    "rang_max": 6,
+    "niveau": 298
+   },
+   "4": {
+    "piste": "Champion",
+    "rang": 4,
+    "rang_max": 6,
+    "niveau": 302
+   }
+  },
+  "HM": {
+   "1": {
+    "piste": "Hero",
+    "rang": 1,
+    "rang_max": 6,
+    "niveau": 305
+   },
+   "2": {
+    "piste": "Hero",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 308
+   },
+   "3": {
+    "piste": "Hero",
+    "rang": 3,
+    "rang_max": 6,
+    "niveau": 311
+   },
+   "4": {
+    "piste": "Hero",
+    "rang": 4,
+    "rang_max": 6,
+    "niveau": 315
+   }
+  },
+  "M": {
+   "1": {
+    "piste": "Myth",
+    "rang": 1,
+    "rang_max": 6,
+    "niveau": 318
+   },
+   "2": {
+    "piste": "Myth",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 321
+   },
+   "3": {
+    "piste": "Myth",
+    "rang": 3,
+    "rang_max": 6,
+    "niveau": 324
+   },
+   "4": {
+    "piste": null,
+    "rang": null,
+    "rang_max": null,
+    "niveau": 344
+   }
+  }
+ },
+ "chute_objets": {
+  "270909": {
+   "NM": {
+    "piste": "Champion",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 295,
+    "rang_jusqua": 3
+   },
+   "HM": {
+    "piste": "Hero",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 308,
+    "rang_jusqua": 3
+   },
+   "M": {
+    "piste": "Myth",
+    "rang": 2,
+    "rang_max": 6,
+    "niveau": 321,
+    "rang_jusqua": 3
+   }
+  }
+ },
+ "simc": {
+  "palier": "MID2",
+  "branche": "midnight"
+ },
+ "venomstones": {
+  "emplacements": [
+   "TRINKET",
+   "NECK",
+   "WEAPON",
+   "TWOHWEAPON",
+   "RANGED",
+   "HOLDABLE",
+   "SHIELD"
+  ],
+  "niveau_max": {
+   "M": 341
+  }
+ },
+ "raids": [
+  {
+   "id": 1320,
+   "nom": {
+    "fr": "L’abîme Venimeux",
+    "en": "The Venomous Abyss"
+   },
+   "boss": [
+    {
+     "id": 2888,
+     "nom": {
+      "fr": "Nek’zali l’Entortillâme",
+      "en": "Nek'zali the Soulcoiler"
+     },
+     "ordre": 1,
+     "palier": 1,
+     "trash": false,
+     "haut_fait": 63523,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966621.jpg",
+     "objets": [
+      {
+       "id": 268230,
+       "nom": {
+        "fr": "Couronne du crochet éternel",
+        "en": "Crown of the Eternal Fang"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705647.jpg"
+      },
+      {
+       "id": 270162,
+       "nom": {
+        "fr": "Réceptacle rituel de l’Entortillâme",
+        "en": "Soulcoiler Ritual Vessel"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence"
+         ],
+         "en": [
+          "Intellect"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous invoquez 5 esprits d’adeptes entortillâme en 2 s et sacrifiez leur essence, ce qui accorde une barrière réduisant les dégâts subis de 50 % à un personnage allié pendant 20 s ou jusqu’à un maximum de 50215 points de dégâts.\r\n\r\nLa mort de personnages alliés réduit le temps de recharge de 30 s et invoque immédiatement un esprit à sacrifier. (2 min de recharge)"
+         ],
+         "en": [
+          "Use: Call forth 5 Soulcoiler Cultist spirits over 2 sec and sacrifice their essence, each granting an ally a barrier reducing damage taken by 50% for 20 sec or until 50,215 damage has been prevented.\r\n\r\nAllied deaths reduce this cooldown by 30 sec and immediately summon a Soulcoil Cultist spirit for sacrifice. (2 Min Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956752.jpg"
+      },
+      {
+       "id": 268203,
+       "nom": {
+        "fr": "Écorche-esprit maléficiant",
+        "en": "Hexing Spiritrender"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "« C’est le seul moyen. » – Nek’zali",
+         "en": "\"Dis be de only way.\" - Nek'zali"
+        },
+        "vitesse": 1.8
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Dague",
+        "en": "Dagger"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515621.jpg"
+      },
+      {
+       "id": 268236,
+       "nom": {
+        "fr": "Collants sacrificiels de l’initiée",
+        "en": "Initiate's Sacrificial Tights"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667310.jpg"
+      },
+      {
+       "id": 268235,
+       "nom": {
+        "fr": "Habit de l’éveil",
+        "en": "Vestment of the Awakening"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579166.jpg"
+      },
+      {
+       "id": 268229,
+       "nom": {
+        "fr": "Garde-crâne du sacrifice ressuscité",
+        "en": "Skullguard of the Risen Sacrifice"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739389.jpg"
+      },
+      {
+       "id": 268245,
+       "nom": {
+        "fr": "Solerets de sectatrice inhumée",
+        "en": "Entombed Cultist's Sabatons"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515792.jpg"
+      },
+      {
+       "id": 268208,
+       "nom": {
+        "fr": "Fendoir de cérémonie de puis’sang",
+        "en": "Strongblood's Ceremonial Cleaver"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "D’autres avaient remarqué son obsession. L’a-t-il ignorée ? Ou ne voulait-il pas voir ce qu’était devenue sa sœur ?",
+         "en": "Others had noticed her obsession. Did he ignore it? Or could he not see his sister for what she had become?"
+        },
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Hache",
+        "en": "Axe"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7736101.jpg"
+      },
+      {
+       "id": 270930,
+       "nom": {
+        "fr": "Griffe de rampe-tombe",
+        "en": "Tomb-Creeper's Claw"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Arme de pugilat",
+        "en": "Fist Weapon"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7530467.jpg"
+      },
+      {
+       "id": 268248,
+       "nom": {
+        "fr": "Châle d’invocation amani",
+        "en": "Amani Summoning Shawl"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Kale, Ula’tek ! Ula’tek ban kale !",
+         "en": "Kale, Ula'tek! Ula'tek ban kale!"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CLOAK",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487939.jpg"
+      },
+      {
+       "id": 268218,
+       "nom": {
+        "fr": "Marcheurs des esprits de Nek’zali",
+        "en": "Nek'zali's Spiritwalkers"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667305.jpg"
+      },
+      {
+       "id": 268240,
+       "nom": {
+        "fr": "Entraves d’esprit fébrile",
+        "en": "Restless Spirit Shackles"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WRIST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/8095063.jpg"
+      },
+      {
+       "id": 268216,
+       "nom": {
+        "fr": "Cordelette du Reliquaire maudite",
+        "en": "Cursed Reliquary Cincture"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789852.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2874,
+     "nom": {
+      "fr": "Sentinelles inhumées",
+      "en": "Entombed Sentinels"
+     },
+     "ordre": 2,
+     "palier": 2,
+     "trash": false,
+     "haut_fait": 63524,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966620.jpg",
+     "objets": [
+      {
+       "id": 270913,
+       "nom": {
+        "fr": "Idole forgée dans le venin",
+        "en": "Venomforged Idol"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les mains. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set hand item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HAND",
+       "classes": [
+        1,
+        2,
+        6
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/133262.jpg"
+      },
+      {
+       "id": 270912,
+       "nom": {
+        "fr": "Idole coulée dans le venin",
+        "en": "Venomcast Idol"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les mains. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set hand item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HAND",
+       "classes": [
+        3,
+        7,
+        13
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237234.jpg"
+      },
+      {
+       "id": 270911,
+       "nom": {
+        "fr": "Idole tannée au venin",
+        "en": "Venomcured Idol"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les mains. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set hand item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HAND",
+       "classes": [
+        4,
+        10,
+        11,
+        12
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237242.jpg"
+      },
+      {
+       "id": 270910,
+       "nom": {
+        "fr": "Idole tissée de venin",
+        "en": "Venomwoven Idol"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les mains. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set hand item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HAND",
+       "classes": [
+        5,
+        8,
+        9
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237179.jpg"
+      },
+      {
+       "id": 268250,
+       "nom": {
+        "fr": "Chaîne vitriolique de sentinelle",
+        "en": "Sentinel's Vitriolic Chain"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Dégâts subis de Venin mortel sur l’île Annelée et dans l’abîme Venimeux réduits de 7 %.\r\n\r\n"
+         ],
+         "en": [
+          "Equip: Damage taken from Deadly Venom on the Coiled Isle and within the Venomous Abyss reduced by 7%.\r\n\r\n"
+         ]
+        },
+        "description": {
+         "fr": "La malédiction de son sang vous purge.",
+         "en": "Curse of her blood purge you."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "NECK",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866585.jpg"
+      },
+      {
+       "id": 270165,
+       "nom": {
+        "fr": "Cœur bouillonnant de la garde",
+        "en": "Keeper's Seething Core"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance élevée de vous octroyer Concentration d’Ula’tek, ce qui augmente votre Hâte de 67 pendant 12 s. Cet effet peut être appliqué plusieurs fois simultanément. \r\n\r\nSi deux applications ou plus sont actives, votre concentration s’intensifie davantage, ce qui augmente l’effet de 20 %."
+         ],
+         "en": [
+          "Equip: Your attacks have a high chance to grant you Focus of Ula'tek, increasing your Haste by 67 for 12 sec. Multiple applications may overlap.\r\n\r\nWhen two or more applications are active, your focus sharpens further to increase the effect by 20%."
+         ]
+        },
+        "description": {
+         "fr": "La malédiction de son venin vous trouve.",
+         "en": "Curse of her venom find you."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956747.jpg"
+      },
+      {
+       "id": 268204,
+       "nom": {
+        "fr": "Kriss-venin de l’assemblage ancien",
+        "en": "Ancient Construct's Venomshiv"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Polyvalence"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 1.8
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Dague",
+        "en": "Dagger"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7701065.jpg"
+      },
+      {
+       "id": 268198,
+       "nom": {
+        "fr": "Écraseur caustique de gardien",
+        "en": "Caustic Keeper-Crusher"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Masse",
+        "en": "Mace"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7576051.jpg"
+      },
+      {
+       "id": 268224,
+       "nom": {
+        "fr": "Grèves du gardien de venin",
+        "en": "Venom Warden's Greaves"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515798.jpg"
+      },
+      {
+       "id": 268228,
+       "nom": {
+        "fr": "Crispins roussis par le venin",
+        "en": "Venom-Singed Cuffs"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WRIST",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807652.jpg"
+      },
+      {
+       "id": 268219,
+       "nom": {
+        "fr": "Masque de guerre de chasse des ombres",
+        "en": "Shadow Hunter's Warmask"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678400.jpg"
+      },
+      {
+       "id": 268197,
+       "nom": {
+        "fr": "Échine de l’abysse sssifflante",
+        "en": "Spine of the Hissing Abyss"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HOLDABLE",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7500005.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2894,
+     "nom": {
+      "fr": "L’expédition perdue",
+      "en": "The Lost Explorers"
+     },
+     "ordre": 3,
+     "palier": 2,
+     "trash": false,
+     "haut_fait": 63525,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966622.jpg",
+     "objets": [
+      {
+       "id": 270925,
+       "nom": {
+        "fr": "Vestige forgé dans le venin",
+        "en": "Venomforged Remnant"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les épaules. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set shoulder item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "SHOULDER",
+       "classes": [
+        1,
+        2,
+        6
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/133262.jpg"
+      },
+      {
+       "id": 270924,
+       "nom": {
+        "fr": "Vestige coulé dans le venin",
+        "en": "Venomcast Remnant"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les épaules. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set shoulder item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "SHOULDER",
+       "classes": [
+        3,
+        7,
+        13
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237234.jpg"
+      },
+      {
+       "id": 270923,
+       "nom": {
+        "fr": "Vestige tanné au venin",
+        "en": "Venomcured Remnant"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les épaules. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set shoulder item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "SHOULDER",
+       "classes": [
+        4,
+        10,
+        11,
+        12
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237242.jpg"
+      },
+      {
+       "id": 270922,
+       "nom": {
+        "fr": "Vestige tissé de venin",
+        "en": "Venomwoven Remnant"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les épaules. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set shoulder item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "SHOULDER",
+       "classes": [
+        5,
+        8,
+        9
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237179.jpg"
+      },
+      {
+       "id": 270164,
+       "nom": {
+        "fr": "Sac sans fond de Gebbo",
+        "en": "Gebbo's Bottomless Bag"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Lorsque vous lancez des sorts ou utilisez des techniques, vous avez une chance de piocher un artéfact d’une valeur discutable, qui augmente vos caractéristiques secondaires de différentes manières. Il ne reste sans doute plus aucun poisson dans le sac, mais difficile d’en avoir la certitude."
+         ],
+         "en": [
+          "Equip: You have a chance to pull an artifact of questionable value out of the bag when casting spells and abilities, enhancing your secondary stats in various ways. There are probably no fish left in the bag, but it's hard to be sure."
+         ]
+        },
+        "description": {
+         "fr": "Du poisson infect ! Ça recommence ! Je devrais avoir un contrôle total !",
+         "en": "Disgusting fish! How does this keep happening? I should have total control!"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/4549224.jpg"
+      },
+      {
+       "id": 270160,
+       "nom": {
+        "fr": "Garde-carapace de second",
+        "en": "First Mate's Shellward"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous déployez le garde-carapace pour absorber jusqu’à 40 % des dégâts subis, jusqu’à 121947 points de dégâts, pendant 30 s au maximum. Le garde-carapace se durcit tant que vous vous trouvez en dessous de 40 % de points de vie, et réduit les dégâts de 80 % à la place.\r\n\r\nTant que le garde-carapace persiste, vous infligez 6067 points de dégâts physiques aux adversaires attaquant en mêlée. (1 min 30 s de recharge)"
+         ],
+         "en": [
+          "Use: Deploy the Shellward to absorb up to 40% of incoming damage until 121,947 damage has been prevented for up to 30 sec. The Shellward hardens while you are below 40% health, reducing damage by 80% instead.\r\n\r\nDeal 6,067 Physical damage to melee attackers while the Shellward holds. (1 Min 30 Sec Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/6361206.jpg"
+      },
+      {
+       "id": 268210,
+       "nom": {
+        "fr": "Casse-tête spirituel malveillant",
+        "en": "Malevolent Spiritcudgel"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Masse",
+        "en": "Mace"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7502390.jpg"
+      },
+      {
+       "id": 268200,
+       "nom": {
+        "fr": "Pétoire de secours de Gebbo",
+        "en": "Gebbo's Backup Blaster"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Heureusement qu’elle était au fond de son sac.",
+         "en": "Good thing he kept it at the bottom of his bags."
+        },
+        "vitesse": 3.0
+       },
+       "categorie": "arme",
+       "emplacement": "RANGEDRIGHT",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Arme à feu",
+        "en": "Gun"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7476193.jpg"
+      },
+      {
+       "id": 268227,
+       "nom": {
+        "fr": "Écharpe-crâne non possédée",
+        "en": "Unpossessed Skullsash"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Soigneusement nettoyée avec du poisson pour supprimer toute trace de possession.",
+         "en": "Thoroughly cleansed with fish to remove all traces of possession."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678393.jpg"
+      },
+      {
+       "id": 268242,
+       "nom": {
+        "fr": "Chaperon de sage aux parchemins errant",
+        "en": "Errant Scrollsage's Hood"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667309.jpg"
+      },
+      {
+       "id": 268258,
+       "nom": {
+        "fr": "Bottes de voyage téméraire",
+        "en": "Boots of the Reckless Wayfarer"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789853.jpg"
+      },
+      {
+       "id": 268239,
+       "nom": {
+        "fr": "Brassards liés à la carapace",
+        "en": "Shellbound Bracers"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WRIST",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739385.jpg"
+      },
+      {
+       "id": 268196,
+       "nom": {
+        "fr": "Garde-scutelle balafré de venin",
+        "en": "Venom-Slashed Scuteward"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHIELD",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Bouclier",
+        "en": "Shield"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7553253.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2882,
+     "nom": {
+      "fr": "Vashnik le Malveillant",
+      "en": "Vashnik the Malignant"
+     },
+     "ordre": 4,
+     "palier": 3,
+     "trash": false,
+     "haut_fait": 63526,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966618.jpg",
+     "objets": [
+      {
+       "id": 270929,
+       "nom": {
+        "fr": "Icône forgée dans le venin",
+        "en": "Venomforged Icon"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour le torse. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set chest item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "CHEST",
+       "classes": [
+        1,
+        2,
+        6
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/133262.jpg"
+      },
+      {
+       "id": 270928,
+       "nom": {
+        "fr": "Icône coulée dans le venin",
+        "en": "Venomcast Icon"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour le torse. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set chest item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "CHEST",
+       "classes": [
+        3,
+        7,
+        13
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237234.jpg"
+      },
+      {
+       "id": 270927,
+       "nom": {
+        "fr": "Icône tannée au venin",
+        "en": "Venomcured Icon"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour le torse. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set chest item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "CHEST",
+       "classes": [
+        4,
+        10,
+        11,
+        12
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237242.jpg"
+      },
+      {
+       "id": 270926,
+       "nom": {
+        "fr": "Icône tissée de venin",
+        "en": "Venomwoven Icon"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour le torse. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set chest item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "CHEST",
+       "classes": [
+        5,
+        8,
+        9
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237179.jpg"
+      },
+      {
+       "id": 268249,
+       "nom": {
+        "fr": "Bague d’alchimiste vil",
+        "en": "Vile Alchemist's Band"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Dégâts subis de Venin mortel sur l’île Annelée et dans l’abîme Venimeux réduits de 7 %."
+         ],
+         "en": [
+          "Equip: Damage taken from Deadly Venom on the Coiled Isle and within the Venomous Abyss reduced by 7%."
+         ]
+        },
+        "description": {
+         "fr": "Ooh, un cobaye vivant !",
+         "en": "Ooh, a live subject!"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FINGER",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866597.jpg"
+      },
+      {
+       "id": 268246,
+       "nom": {
+        "fr": "Spallières de venin écumant",
+        "en": "Frothing Venom Spaulders"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679657.jpg"
+      },
+      {
+       "id": 268254,
+       "nom": {
+        "fr": "Ceinture à mélange serpentine",
+        "en": "Serpentine Mixing Belt"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Un peu de ceci, un peu de cela.",
+         "en": "Little bit of this, little bit of that."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705642.jpg"
+      },
+      {
+       "id": 268260,
+       "nom": {
+        "fr": "Bottes de guerre de monstre à écailles",
+        "en": "Scaled Fiend's Warboots"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730298.jpg"
+      },
+      {
+       "id": 268214,
+       "nom": {
+        "fr": "Tranchant denté malveillant",
+        "en": "Malignant Toothed Edge"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Epée",
+        "en": "Sword"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7506565.jpg"
+      },
+      {
+       "id": 270166,
+       "nom": {
+        "fr": "Rancune sanguinaire de Vashnik",
+        "en": "Vashnik's Sanguine Rancor"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité"
+         ],
+         "en": [
+          "Agility"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance élevée de faire naître en vous une rancune sanguinaire. Au bout de 15 fois, la rancune explose et asperge votre cible et l’ensemble des adversaires à proximité d’une bile cramoisie, qui inflige 25688 points de dégâts d’ombre répartis entre les adversaires. Dégâts augmentés de 30 % par personnage adverse supplémentaire, jusqu’à un maximum de 150 %.\r\n\r\nSi une seule cible adverse a été touchée, la bile concentrée inflige 6422 points de dégâts d’ombre supplémentaires en 3 s."
+         ],
+         "en": [
+          "Equip: Your attacks have a very high chance to build sanguine rancor within you. After 15 times, the rancor erupts to scourge your target and all nearby enemies with crimson bile, dealing 25,688 Shadow damage split between them. Damage increased by 30% per additional enemy, up to 150%.\r\n\r\nIf only one enemy is struck, the concentrated bile deals an additional 6,422 Shadow damage over 3 sec."
+         ]
+        },
+        "description": {
+         "fr": "Cramoisi. Visqueux. Délicieux.",
+         "en": "Crimson. Viscous. Delicious."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/6011948.jpg"
+      },
+      {
+       "id": 270161,
+       "nom": {
+        "fr": "Crochet de malveillance ombreuse",
+        "en": "Fang of Umbral Malignance"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence"
+         ],
+         "en": [
+          "Intellect"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts néfastes ont de fortes chances de souiller votre cible à l’aide d’une malveillance ombreuse, infligeant 67 points de dégâts d’ombre toutes les 3 s pendant 1 min, cumulable jusqu’à 30 fois.\r\n\r\nLa malveillance ombreuse explose à la mort de la cible, ce qui inflige 300 % de ses dégâts restants répartis entre les adversaires proches et appliquant Malveillance ombreuse."
+         ],
+         "en": [
+          "Equip: Your harmful spells have a very high chance to befoul your target with Umbral Malignance, dealing 67 Shadow damage every 3 sec for 1 min, stacking up to 30 times.\r\n\r\nUmbral Malignance bursts upon the target's death, dealing 300% of its remaining damage split between nearby enemies and applying Umbral Malignance."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956745.jpg"
+      },
+      {
+       "id": 268205,
+       "nom": {
+        "fr": "Canalisateur ailé de venimancie",
+        "en": "Venomancer's Winged Channeler"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Bâton",
+        "en": "Staff"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7502501.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2871,
+     "nom": {
+      "fr": "Sszorak",
+      "en": "Sszorak"
+     },
+     "ordre": 5,
+     "palier": 3,
+     "trash": false,
+     "haut_fait": 63527,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966619.jpg",
+     "objets": [
+      {
+       "id": 270921,
+       "nom": {
+        "fr": "Relique forgée dans le venin",
+        "en": "Venomforged Relic"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les jambes. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set leg item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "LEGS",
+       "classes": [
+        1,
+        2,
+        6
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/133262.jpg"
+      },
+      {
+       "id": 270920,
+       "nom": {
+        "fr": "Relique coulée dans le venin",
+        "en": "Venomcast Relic"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les jambes. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set leg item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "LEGS",
+       "classes": [
+        3,
+        7,
+        13
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237234.jpg"
+      },
+      {
+       "id": 270919,
+       "nom": {
+        "fr": "Relique tannée au venin",
+        "en": "Venomcured Relic"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les jambes. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set leg item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "LEGS",
+       "classes": [
+        4,
+        10,
+        11,
+        12
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237242.jpg"
+      },
+      {
+       "id": 270918,
+       "nom": {
+        "fr": "Relique tissée de venin",
+        "en": "Venomwoven Relic"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour les jambes. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set leg item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "LEGS",
+       "classes": [
+        5,
+        8,
+        9
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237179.jpg"
+      },
+      {
+       "id": 270163,
+       "nom": {
+        "fr": "Férocité de Sszorak",
+        "en": "Sszorak's Ferocity"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force"
+         ],
+         "en": [
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance élevée d’être suivies de Ravage, Estropier ou Tempête en fonction du nombre d’adversaires à proximité.\r\n\r\nVotre instinct meurtrier est exacerbé et déclenche cet effet au cours de la prochaine attaque que vous portez après avoir vaincu une cible adverse. Ne peut se produire qu’une fois toutes les 10 s."
+         ],
+         "en": [
+          "Equip: You have a high chance to follow up your attacks with Ravage, Mutilate, or Tempest based on the number of nearby enemies.\r\n\r\nYour killer instincts are honed, triggering this effect on your next attack upon defeating an enemy. May only occur once per 10 sec."
+         ]
+        },
+        "description": {
+         "fr": "Combattre. Hurler. Mourir.",
+         "en": "Fight. Scream. Die."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956757.jpg"
+      },
+      {
+       "id": 270174,
+       "nom": {
+        "fr": "Idole du nexus hurlant",
+        "en": "Idol of the Howling Nexus"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Maîtrise"
+         ],
+         "en": [
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Les esquives, les parades ou les blocages ont une chance élevée de faire souffler des vents favorables, qui augmentent votre Force ou Agilité de 187 et votre Vitesse de 75 pendant 12 s.\r\n\r\nSi vous n’avez pas esquivé, paré ou bloqué depuis 15 s, cet effet se déclenche immédiatement. Ne peut se produire qu’une fois toutes les 1 min."
+         ],
+         "en": [
+          "Equip: Dodging, parrying, or blocking has a high chance to call bolstering winds, increasing your Strength or Agility by 187 and Speed by 75 for 12 sec.\n\nIf you have not dodged, parried, or blocked for 15 sec, this effect is triggered immediately. May only occur once per 1 min."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237237.jpg"
+      },
+      {
+       "id": 268206,
+       "nom": {
+        "fr": "Martelet de sauvage ondulant",
+        "en": "Slithering Savage's Gavel"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Masse",
+        "en": "Mace"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7502390.jpg"
+      },
+      {
+       "id": 268201,
+       "nom": {
+        "fr": "Glaive d’os venimeux",
+        "en": "Venomous Boneglaive"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Glaives de guerre",
+        "en": "Warglaives"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7499262.jpg"
+      },
+      {
+       "id": 268257,
+       "nom": {
+        "fr": "Écharpe caustique cerclée de chaînes",
+        "en": "Caustic Chain-Wrapped Sash"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520891.jpg"
+      },
+      {
+       "id": 268234,
+       "nom": {
+        "fr": "Poignes de massacre impitoyables",
+        "en": "Ruthless Slaughtergrips"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Massssacre !",
+         "en": "Slaughter!"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HAND",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679654.jpg"
+      },
+      {
+       "id": 268233,
+       "nom": {
+        "fr": "Bottes à écailles féroces",
+        "en": "Ferocious Scaleboots"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7557369.jpg"
+      },
+      {
+       "id": 268252,
+       "nom": {
+        "fr": "Bague griffe de la brute dominante",
+        "en": "Apex Brute's Claw Ring"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Dégâts subis de Venin mortel sur l’île Annelée et dans l’abîme Venimeux réduits de 7 %."
+         ],
+         "en": [
+          "Equip: Damage taken from Deadly Venom on the Coiled Isle and within the Venomous Abyss reduced by 7%."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FINGER",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866608.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2887,
+     "nom": {
+      "fr": "Les crochets jumeaux",
+      "en": "The Twin Fangs"
+     },
+     "ordre": 6,
+     "palier": 3,
+     "trash": false,
+     "haut_fait": 63528,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966623.jpg",
+     "objets": [
+      {
+       "id": 270917,
+       "nom": {
+        "fr": "Effigie forgée dans le venin",
+        "en": "Venomforged Effigy"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour la tête. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set head item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HEAD",
+       "classes": [
+        1,
+        2,
+        6
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/133262.jpg"
+      },
+      {
+       "id": 270916,
+       "nom": {
+        "fr": "Effigie coulée dans le venin",
+        "en": "Venomcast Effigy"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour la tête. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set head item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HEAD",
+       "classes": [
+        3,
+        7,
+        13
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237234.jpg"
+      },
+      {
+       "id": 270915,
+       "nom": {
+        "fr": "Effigie tannée au venin",
+        "en": "Venomcured Effigy"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour la tête. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set head item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HEAD",
+       "classes": [
+        4,
+        10,
+        11,
+        12
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237242.jpg"
+      },
+      {
+       "id": 270914,
+       "nom": {
+        "fr": "Effigie tissée de venin",
+        "en": "Venomwoven Effigy"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous créez un objet d’ensemble pour la tête. Il vous sera lié et adapté à votre classe."
+         ],
+         "en": [
+          "Use: Create a soulbound set head item appropriate for your class."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": "HEAD",
+       "classes": [
+        5,
+        8,
+        9
+       ],
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/237179.jpg"
+      },
+      {
+       "id": 270171,
+       "nom": {
+        "fr": "Antivenin surnaturel",
+        "en": "Preternatural Antivenom"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Score de crit."
+         ],
+         "en": [
+          "Critical Strike"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos soins ont une chance élevée d’imprégner la cible d’un antivenin surnaturel pendant 30 s, qui soigne le personnage-joueur allié à hauteur de 75 % des dégâts subis, jusqu’à ce que 100247 points de vie aient été restaurés."
+         ],
+         "en": [
+          "Equip: Your healing has a high chance to infuse the target with Preternatural Antivenom for 30 sec, healing your ally for 75% of any damage they take until 100,247 health has been restored."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/6011929.jpg"
+      },
+      {
+       "id": 270170,
+       "nom": {
+        "fr": "Glande ruisselante de Vexhul",
+        "en": "Vexhul's Everflowing Gland"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence"
+         ],
+         "en": [
+          "Intellect"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous déversez un torrent de venin corrosif qui inflige 73147 points de dégâts de nature à votre cible. Les dégâts sont augmentés de 1 % par tranche de 1 % de points de vie restants de votre adversaire.\r\n\r\nVous convertissez les fluides vitaux des cibles adverses que vous avez terrassées en venin supplémentaire, qui réduit ce temps de recharge de 5 s. (3 min de recharge)"
+         ],
+         "en": [
+          "Use: Unleash a deluge of caustic venom, dealing 73,147 Nature damage to your target. Damage increased by 1% for every 1% health the enemy has remaining.\r\n\r\nDefeat enemies to catalyze their essential fluids into additional venom, reducing this cooldown by 5 sec. (3 Min Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/6012071.jpg"
+      },
+      {
+       "id": 268251,
+       "nom": {
+        "fr": "Amulette des crochets jumeaux",
+        "en": "Amulet of the Twin Fangs"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Dégâts subis de Venin mortel sur l’île Annelée et dans l’abîme Venimeux réduits de 7 %.\r\n\r\n"
+         ],
+         "en": [
+          "Equip: Damage taken from Deadly Venom on the Coiled Isle and within the Venomous Abyss reduced by 7%.\r\n\r\n"
+         ]
+        },
+        "description": {
+         "fr": "La faim du plus vieux rejeton d’Ula’tek n’a cessé de croître jusqu’à la fin.",
+         "en": "The hunger of Ula'tek's most ancient spawn grew until the very end."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "NECK",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866583.jpg"
+      },
+      {
+       "id": 268264,
+       "nom": {
+        "fr": "Crochet de festin féroce",
+        "en": "Ravenous Feaster's Fang"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 1.8
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Dague",
+        "en": "Dagger"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515621.jpg"
+      },
+      {
+       "id": 268241,
+       "nom": {
+        "fr": "Ornements de l’anneau éternel",
+        "en": "Ornaments of the Eternal Coil"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807660.jpg"
+      },
+      {
+       "id": 268261,
+       "nom": {
+        "fr": "Mules serpentines couvertes de salive",
+        "en": "Bespittled Slitherslippers"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Plutôt luxueuses, malgré la salive.",
+         "en": "Quite luxurious, despite the spittle."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487936.jpg"
+      },
+      {
+       "id": 268223,
+       "nom": {
+        "fr": "Cotte de crochets ophidienne",
+        "en": "Ophidian Fangmail"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554477.jpg"
+      },
+      {
+       "id": 268220,
+       "nom": {
+        "fr": "Étrangleurs en plaques d’écailles",
+        "en": "Scaleplate Strangulators"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HAND",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730302.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2883,
+     "nom": {
+      "fr": "L’Autel annelé",
+      "en": "The Coiled Altar"
+     },
+     "ordre": 7,
+     "palier": 4,
+     "trash": false,
+     "haut_fait": 63529,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966625.jpg",
+     "objets": [
+      {
+       "id": 268225,
+       "nom": {
+        "fr": "Garde-jambes maléficieux torsadés",
+        "en": "Coiled Hex Legguards"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487943.jpg"
+      },
+      {
+       "id": 268231,
+       "nom": {
+        "fr": "Spallières ondulâmes",
+        "en": "Soulslither Spaulders"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705650.jpg"
+      },
+      {
+       "id": 268209,
+       "nom": {
+        "fr": "Aman’muso, vengeance du seigneur de guerre",
+        "en": "Aman'muso, Warlord's Vengeance"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance élevée d’infliger Crochet-venin, ce qui inflige 1328 points de dégâts de nature pendant 6 s s avant d’exploser et d’infliger 581 points de dégâts de nature aux adversaires proches. Cet effet peut être appliqué plusieurs fois simultanément."
+         ],
+         "en": [
+          "Equip: Your attacks have a high chance to apply Venomfang, dealing 1,328 Nature damage over 6 sec before bursting to deal 581 Nature damage to nearby enemies. Multiple applications may overlap."
+         ]
+        },
+        "description": {
+         "fr": "Est-ce toi qui te soumets aux Loas, ou les Loas qui se soumettent à toi ?",
+         "en": "Do you submit to de loa, or do de loa submit to you?"
+        },
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPONMAINHAND",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Hache",
+        "en": "Axe"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7736101.jpg"
+      },
+      {
+       "id": 270173,
+       "nom": {
+        "fr": "Coup de la guillotine de Zul’jin",
+        "en": "Zul'jin's Guillotine Technique"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance d’être suivies de Guillotine, qui projette une gigantesque hache en arc de cercle vers votre cible et lui inflige 11142 points de dégâts physiques.\r\n\r\nLes dégâts sont augmentés de 2 % pour chaque pourcentage de vie manquant à la cible."
+         ],
+         "en": [
+          "Equip: You have a chance to follow up your attacks with Guillotine, hurling a massive axe in an arc at your target to deal 11,142 Physical damage.\r\n\r\nDamage increased by 2% for every 1% health the target is missing."
+         ]
+        },
+        "description": {
+         "fr": "Vous voulez une hache ?",
+         "en": "D'you want axe?"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956755.jpg"
+      },
+      {
+       "id": 268243,
+       "nom": {
+        "fr": "Poignées de l’ombre éternelle",
+        "en": "Grasps of the Eternal Shadow"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HAND",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520895.jpg"
+      },
+      {
+       "id": 270169,
+       "nom": {
+        "fr": "Idole funeste du seigneur des maléfices",
+        "en": "Hex Lord's Dooming Idol"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Hâte"
+         ],
+         "en": [
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts vous infligent Destin funeste du seigneur des maléfices, qui réduit votre Intelligence de 1, cumulable jusqu’à 30 fois. Cet effet ne peut se produire qu’une fois toutes les 6 s.\r\n\r\n",
+          "Utiliser : Vous consumez le pouvoir du Destin funeste du seigneur des maléfices, ce qui augmente votre Intelligence de 12 par cumul pendant 30 s. (30 s de recharge)"
+         ],
+         "en": [
+          "Equip: Your spells afflict you with Hex Lord's Doom, draining your Intellect by 1 up to 30 times. This effect may occur once every 6 sec.\r\n\r\n",
+          "Use: Consume the power of Hex Lord's Doom, increasing your Intellect by 12 per stack for 30 sec. (30 Sec Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/1001629.jpg"
+      },
+      {
+       "id": 268237,
+       "nom": {
+        "fr": "Cuissières de l’union dénouée",
+        "en": "Cuisses of the Uncoiled Union"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789850.jpg"
+      },
+      {
+       "id": 268222,
+       "nom": {
+        "fr": "Cuirasse d’esprit téméraire",
+        "en": "Reckless Spirit Breastplate"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515795.jpg"
+      },
+      {
+       "id": 268213,
+       "nom": {
+        "fr": "Mazé-roa, fureur du seigneur de guerre",
+        "en": "Maze-roa, Warlord's Fury"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance élevée d’infliger Crochet-venin, ce qui inflige 1328 points de dégâts de nature pendant 6 s s avant d’exploser et d’infliger 581 points de dégâts de nature aux adversaires proches. Cet effet peut être appliqué plusieurs fois simultanément."
+         ],
+         "en": [
+          "Equip: Your attacks have a high chance to apply Venomfang, dealing 1,328 Nature damage over 6 sec before bursting to deal 581 Nature damage to nearby enemies. Multiple applications may overlap."
+         ]
+        },
+        "description": {
+         "fr": "Les Loas disent que notre grand-père, le grand Zul’jin, les a trahis. Mais pourquoi les croire eux ?",
+         "en": "De loa say our grandfather, de great Zul'jin, betrayed them. But why believe them?"
+        },
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Hache",
+        "en": "Axe"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7455434.jpg"
+      },
+      {
+       "id": 268253,
+       "nom": {
+        "fr": "Drapé vaudou en soie",
+        "en": "Silken Voodoo Drape"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CLOAK",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678397.jpg"
+      },
+      {
+       "id": 268255,
+       "nom": {
+        "fr": "Bottines d’âmes ricanantes",
+        "en": "Cackling Soultreads"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807651.jpg"
+      },
+      {
+       "id": 268256,
+       "nom": {
+        "fr": "Écharpe du réceptacle lugubre",
+        "en": "Sash of the Forlorn Vessel"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579159.jpg"
+      },
+      {
+       "id": 268259,
+       "nom": {
+        "fr": "Ceinturon de regret toxique",
+        "en": "Girdle of Toxic Regret"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730297.jpg"
+      },
+      {
+       "id": 268211,
+       "nom": {
+        "fr": "Laméfice sinistre",
+        "en": "Baleful Hexblade"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Epée",
+        "en": "Sword"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7723761.jpg"
+      }
+     ]
+    },
+    {
+     "id": 2895,
+     "nom": {
+      "fr": "Ula’tek",
+      "en": "Ula'tek"
+     },
+     "ordre": 8,
+     "palier": 4,
+     "trash": false,
+     "haut_fait": 63476,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/7966624.jpg",
+     "objets": [
+      {
+       "id": 270909,
+       "nom": {
+        "fr": "Bibelot annelé assoupi",
+        "en": "Slumbering Coil Curio"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [],
+         "en": []
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Retrouvez Kirana près du catalyseur à Lune-d’Argent pour l’échanger contre une puissante pièce d’armure d’ensemble de classe.",
+         "en": "Find Kirana near the Catalyst in Silvermoon to trade this for powerful class set armor."
+        },
+        "vitesse": null
+       },
+       "categorie": "jeton",
+       "emplacement": null,
+       "classes": null,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/538441.jpg"
+      },
+      {
+       "id": 268202,
+       "nom": {
+        "fr": "Mâchoire de la déesse entravée",
+        "en": "Jaw of the Shackled Goddess"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force",
+          "Endurance",
+          "Hâte"
+         ],
+         "en": [
+          "Strength",
+          "Stamina",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre Hâte de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Haste by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Epée",
+        "en": "Sword"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7723761.jpg"
+      },
+      {
+       "id": 268215,
+       "nom": {
+        "fr": "Bardiche de démon des couvées abyssal",
+        "en": "Abyssal Broodfiend's Bardiche"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Maîtrise"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre Maîtrise de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Mastery by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Arme d’hast",
+        "en": "Polearm"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7480487.jpg"
+      },
+      {
+       "id": 270168,
+       "nom": {
+        "fr": "Source de rage venimeuse",
+        "en": "Font of Venomous Rage"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Maîtrise"
+         ],
+         "en": [
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous canalisez un déluge de rage venimeuse pendant 2 s, ce qui inflige 382672 points de dégâts de nature à votre cible et éclabousse l’ensemble des adversaires proches, qui subissent 67344 points de dégâts de nature. Dégâts réduits au-delà de 8 cibles. (4 min de recharge)"
+         ],
+         "en": [
+          "Use: Channel a torrent of venomous rage over 2 sec, dealing 382,672 Nature damage to your target and splattering all nearby enemies for 67,344 Nature damage. Damage reduced beyond 8 targets. (4 Min Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/4638540.jpg"
+      },
+      {
+       "id": 270175,
+       "nom": {
+        "fr": "Cœur avide d’Ula’tek",
+        "en": "Voracious Heart of Ula'tek"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Score de crit."
+         ],
+         "en": [
+          "Critical Strike"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous croquez le cœur et vous laissez envahir par une faim vorace, qui vous octroie un bonus de 149 à la Force ou l’Agilité pendant 20 s.\r\n\r\nTant que la faim persiste, vous avez une chance très élevée de dévorer un morceau de votre cible à chaque attaque, ce qui lui inflige 3525 points de dégâts physiques et augmente votre Force ou Agilité de 16 points supplémentaires. (1 min 30 s de recharge)"
+         ],
+         "en": [
+          "Use: Bite the heart and embrace the ravening hunger, gaining 149 Strength or Agility for 20 sec.\r\n\r\nWhile the hunger persists, gain a very high chance to devour a morsel of your target with every attack, dealing 3,525 Physical damage and further increasing your Strength or Agility by 16. (1 Min 30 Sec Cooldown)"
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7956750.jpg"
+      },
+      {
+       "id": 268207,
+       "nom": {
+        "fr": "Grand arc de repos caustique",
+        "en": "Caustic Repose Greatbow"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit."
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre score de Coup critique de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Critical Strike by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": 3.0
+       },
+       "categorie": "arme",
+       "emplacement": "RANGED",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Arc",
+        "en": "Bow"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7488509.jpg"
+      },
+      {
+       "id": 268265,
+       "nom": {
+        "fr": "Reliquaire fléau-des-Aqir",
+        "en": "Aqirbane Reliquary"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Score de crit.",
+          "Hâte",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Stamina",
+          "Critical Strike",
+          "Haste",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Dégâts subis de Venin mortel sur l’île Annelée et dans l’abîme Venimeux réduits de 7 %.\r\n\r\n",
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter une caractéristique secodaire aléatoire de 152, mais de réduire vos autres caractéristiques secondaires de 25 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Damage taken from Deadly Venom on the Coiled Isle and within the Venomous Abyss reduced by 7%.\r\n\r\n",
+          "Equip: Your spells and abilities have a chance to increase a random secondary stat by 152 but reduce your other secondary stats by 25 for 12 sec."
+         ]
+        },
+        "description": {
+         "fr": "Les Aqir ont fui sa méchante attaque, mais les rivières de venin qu’elle a laissé dans son sillage n’ont fait aucune distinction.",
+         "en": "The aqir fled before her vicious onslaught, but the rivers of venom left in her wake were indiscriminate."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "NECK",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866590.jpg"
+      },
+      {
+       "id": 271874,
+       "nom": {
+        "fr": "Capuche horrifique du gardien de venin",
+        "en": "Venomkeeper's Horrific Cowl"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre Maîtrise de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Mastery by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520904.jpg"
+      },
+      {
+       "id": 271875,
+       "nom": {
+        "fr": "Regard du guetteur lové",
+        "en": "Gaze of the Coiled Watcher"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre Hâte de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Haste by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579164.jpg"
+      },
+      {
+       "id": 271876,
+       "nom": {
+        "fr": "Cuirasse croc-d’effroi éveillée",
+        "en": "Awoken Dreadfang Cuirass"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre Maîtrise de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Mastery by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789856.jpg"
+      },
+      {
+       "id": 271878,
+       "nom": {
+        "fr": "Hauts-de-chausses de la rancune déliée",
+        "en": "Chausses of Unbound Rancor"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit."
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts et techniques ont une chance d’augmenter votre score de Coup critique de 193, mais de réduire vos autres caractéristiques secondaires de 32 pendant 12 s."
+         ],
+         "en": [
+          "Equip: Your spells and abilities have a chance to increase your Critical Strike by 193 but reduce your other secondary stats by 32 for 12 sec."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739390.jpg"
+      },
+      {
+       "id": 271093,
+       "nom": {
+        "fr": "Zatha’tek, souffle de corruption",
+        "en": "Zatha'tek, Breath of Corruption"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit."
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance d’infliger Souffle de corruption, ce qui inflige 3671 points de dégâts de nature et crée une déchirure nécrotique qui persiste jusqu’à la mort et augmente les dégâts de cet effet de 5 %, jusqu’à 10 fois.\r\n\r\n"
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to inflict Breath of Corruption, dealing 3,671 Nature damage and rending a Necrotic Tear that persists until death and increases the damage of this effect by 5%, up to 10 times.\r\n\r\n"
+         ]
+        },
+        "description": {
+         "fr": "Enfouissez tout. Personne ne doit découvrir le lourd tribut que nous avons payé.",
+         "en": "Bury dem. They must never know de price we paid."
+        },
+        "vitesse": 1.8
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Dague",
+        "en": "Dagger"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7578560.jpg"
+      },
+      {
+       "id": 271092,
+       "nom": {
+        "fr": "Jan’thrazet, le Crochâme",
+        "en": "Jan'thrazet, the Soul Fang"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts ont une chance de saper la volonté d’une cible adverse proche, ce qui réduit sa vitesse d’incantation de 10 % et augmente votre Hâte de 70 pendant 12 s.\r\n\r\n"
+         ],
+         "en": [
+          "Equip: Your spells have a chance to drain a nearby enemy's will, reducing their cast speed by 10% and increasing your Haste by 70 for 12 sec.\r\n\r\n"
+         ]
+        },
+        "description": {
+         "fr": "C’est sur les os de chaque Amani sacrifié que notre empire se dressera.",
+         "en": "Upon de bones of each Amani's sacrifice, our empire will rise."
+        },
+        "vitesse": 1.8
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Dague",
+        "en": "Dagger"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7850590.jpg"
+      }
+     ]
+    },
+    {
+     "id": -1320,
+     "nom": {
+      "fr": "Trash",
+      "en": "Trash"
+     },
+     "ordre": 9,
+     "palier": 1,
+     "trash": true,
+     "haut_fait": null,
+     "icone": null,
+     "objets": [
+      {
+       "id": 271434,
+       "nom": {
+        "fr": "Mantelet de rite venimeux",
+        "en": "Venom Rite Mantle"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667312.jpg"
+      },
+      {
+       "id": 271435,
+       "nom": {
+        "fr": "Mules de la sssecte sssifflante",
+        "en": "Slippers of the Hissing Cult"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520892.jpg"
+      },
+      {
+       "id": 271436,
+       "nom": {
+        "fr": "Ceinturon ondulécaille",
+        "en": "Slitherscale Girdle"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679649.jpg"
+      },
+      {
+       "id": 271438,
+       "nom": {
+        "fr": "Heaume mystique d’archéologue du temple",
+        "en": "Temple Delver's Mystic Helm"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487942.jpg"
+      },
+      {
+       "id": 271440,
+       "nom": {
+        "fr": "Grèves des profondeurs nauséabondes",
+        "en": "Greaves of the Noxious Depths"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705643.jpg"
+      },
+      {
+       "id": 271441,
+       "nom": {
+        "fr": "Camail reptilien écrasant",
+        "en": "Crushing Coiler Coif"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554479.jpg"
+      },
+      {
+       "id": 271444,
+       "nom": {
+        "fr": "Espauliers du sacrifice oublié",
+        "en": "Pauldrons of the Forgotten Sacrifice"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739391.jpg"
+      },
+      {
+       "id": 271445,
+       "nom": {
+        "fr": "Grande ceinture de la brute à crochets",
+        "en": "Fanged Brute's Greatbelt"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Polyvalence",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Versatility",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515791.jpg"
+      },
+      {
+       "id": 271638,
+       "nom": {
+        "fr": "Œil de jade du serpent lié",
+        "en": "Bound Serpent's Jade Eye"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "NECK",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7866580.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1317,
+   "nom": {
+    "fr": "La grotte des Marées",
+    "en": "The Tidebound Grotto"
+   },
+   "boss": [
+    {
+     "id": 2849,
+     "nom": {
+      "fr": "Nymrissa Mande-vagues",
+      "en": "Nymrissa Wavecaller"
+     },
+     "ordre": 1,
+     "palier": 1,
+     "trash": false,
+     "haut_fait": 63682,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/3012069.jpg",
+     "objets": [
+      {
+       "id": 270167,
+       "nom": {
+        "fr": "Pierre marine de Mande-vagues",
+        "en": "Wavecaller's Seastone"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Hâte"
+         ],
+         "en": [
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts ont une chance élevée d’invoquer le pouvoir de l’océan, ce qui vous octroie Clairvoyance des marées et augmente votre Intelligence de 22 jusqu’à 6 fois. Une fois ce seuil atteint, vos sorts réduisent l’effet de Clairvoyance des marées avant d’entamer un nouveau cycle."
+         ],
+         "en": [
+          "Equip: Your spells have a high chance to call to the sea, granting Tidal Insight to increase your Intellect by 22 up to 6 times. After reaching its peak, your spells instead diminish Tidal Insight before beginning the cycle anew."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/1020350.jpg"
+      },
+      {
+       "id": 268199,
+       "nom": {
+        "fr": "Explose-bulles de percemarée",
+        "en": "Tidepiercer's Bubble Popper"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": {
+         "fr": "Pop, pop, pop.",
+         "en": "Pop, pop, pop."
+        },
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Bâton",
+        "en": "Staff"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7552246.jpg"
+      },
+      {
+       "id": 268221,
+       "nom": {
+        "fr": "Robe de l’ensorceleuse liée par les flots",
+        "en": "Tidebound Sorcereress's Robes"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520906.jpg"
+      },
+      {
+       "id": 268238,
+       "nom": {
+        "fr": "Poignes de fureur tourbillonnante",
+        "en": "Grips of Swirling Fury"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HAND",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789857.jpg"
+      },
+      {
+       "id": 268226,
+       "nom": {
+        "fr": "Spallières de mer agitée",
+        "en": "Swelling Sea Spaulders"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHOULDER",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730305.jpg"
+      },
+      {
+       "id": 268263,
+       "nom": {
+        "fr": "Fronde mystique d’écaille-de-givre",
+        "en": "Frostscale's Mystic Frond"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HOLDABLE",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7500005.jpg"
+      },
+      {
+       "id": 268262,
+       "nom": {
+        "fr": "Anti-plouf bulle-nageoire",
+        "en": "Bubblefin Splash Guard"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "SHIELD",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Bouclier",
+        "en": "Shield"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7553253.jpg"
+      },
+      {
+       "id": 268232,
+       "nom": {
+        "fr": "Cordelette de la grotte abyssale",
+        "en": "Cincture of the Abyssal Grotto"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807649.jpg"
+      },
+      {
+       "id": 268247,
+       "nom": {
+        "fr": "Bottes des brisants",
+        "en": "Breakwater Boots"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Hâte",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Haste",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FEET",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679650.jpg"
+      },
+      {
+       "id": 268217,
+       "nom": {
+        "fr": "Garde-poignets de marée montante",
+        "en": "Rising Tide Wristguards"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WRIST",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554475.jpg"
+      },
+      {
+       "id": 268244,
+       "nom": {
+        "fr": "Ceinturon de la grotte oubliée",
+        "en": "Forgotten Grotto Girdle"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Polyvalence"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "WAIST",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739383.jpg"
+      },
+      {
+       "id": 268266,
+       "nom": {
+        "fr": "Bague à bulles attrayante",
+        "en": "Alluring Bubbleband"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Hâte",
+          "Polyvalence"
+         ],
+         "en": [
+          "Stamina",
+          "Haste",
+          "Versatility"
+         ]
+        },
+        "effets": {
+         "fr": [],
+         "en": []
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FINGER",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/1391765.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1324,
+   "nom": {
+    "fr": "Le Déliement de Kith’ix",
+    "en": "The Unbinding of Kith'ix"
+   },
+   "boss": [
+    {
+     "id": 2896,
+     "nom": {
+      "fr": "Kith’ix",
+      "en": "Kith'ix"
+     },
+     "ordre": 1,
+     "palier": 3,
+     "trash": false,
+     "haut_fait": 63694,
+     "icone": "https://render.worldofwarcraft.com/eu/icons/56/8214194.jpg",
+     "objets": [
+      {
+       "id": 281235,
+       "nom": {
+        "fr": "Jambières de tisse-Vide",
+        "en": "Voidweaver's Leggings"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance de faire jaillir de l’énergie du Vide et d’infliger 1307 points de dégâts d’ombre aux adversaires proches. Si vous êtes sous l’effet de la malédiction du venin, ces dégâts augmentent de 15 %."
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to erupt with void energy, dealing 1,307 Shadow damage to all nearby enemies. If you are Venomcursed, this damage is increased by 15%."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "LEGS",
+       "type_armure": "cloth",
+       "sous_type": {
+        "fr": "Tissu",
+        "en": "Cloth"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807657.jpg"
+      },
+      {
+       "id": 281236,
+       "nom": {
+        "fr": "Protège-torse de la terreur palpable",
+        "en": "Chestwrap of Palpable Terror"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Hâte"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Haste"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance de faire jaillir de l’énergie du Vide et d’infliger 1307 points de dégâts d’ombre aux adversaires proches. Si vous êtes sous l’effet de la malédiction du venin, ces dégâts augmentent de 15 %."
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to erupt with void energy, dealing 1,307 Shadow damage to all nearby enemies. If you are Venomcursed, this damage is increased by 15%."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "CHEST",
+       "type_armure": "leather",
+       "sous_type": {
+        "fr": "Cuir",
+        "en": "Leather"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678398.jpg"
+      },
+      {
+       "id": 281238,
+       "nom": {
+        "fr": "Gantelets du commandant aberrant",
+        "en": "Aberrant Commander's Gauntlets"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance de faire jaillir de l’énergie du Vide et d’infliger 1307 points de dégâts d’ombre aux adversaires proches. Si vous êtes sous l’effet de la malédiction du venin, ces dégâts augmentent de 15 %."
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to erupt with void energy, dealing 1,307 Shadow damage to all nearby enemies. If you are Venomcursed, this damage is increased by 15%."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HAND",
+       "type_armure": "mail",
+       "sous_type": {
+        "fr": "Mailles",
+        "en": "Mail"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554478.jpg"
+      },
+      {
+       "id": 281239,
+       "nom": {
+        "fr": "Calot du mastodonte corrodé",
+        "en": "Corroded Hulk's Skullcap"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Force",
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Strength",
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance de faire jaillir de l’énergie du Vide et d’infliger 1307 points de dégâts d’ombre aux adversaires proches. Si vous êtes sous l’effet de la malédiction du venin, ces dégâts augmentent de 15 %."
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to erupt with void energy, dealing 1,307 Shadow damage to all nearby enemies. If you are Venomcursed, this damage is increased by 15%."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "HEAD",
+       "type_armure": "plate",
+       "sous_type": {
+        "fr": "Plaques",
+        "en": "Plate"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515797.jpg"
+      },
+      {
+       "id": 281029,
+       "nom": {
+        "fr": "Anneau de mande-essaim",
+        "en": "Band of the Swarmcaller"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Endurance",
+          "Hâte",
+          "Maîtrise"
+         ],
+         "en": [
+          "Stamina",
+          "Haste",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos attaques ont une chance d’amplifier les murmures de l’anneau et d’invoquer un fléau couvacide. Le fléau vole vers votre cible et explose, infligeant 1743 points de dégâts de nature aux adversaires proches."
+         ],
+         "en": [
+          "Equip: Your attacks have a chance to amplify the band's whispers, calling forth an Acidbrood Scourge. The scourge flies into your target and detonates, causing 1,743 Nature damage to all nearby enemies."
+         ]
+        },
+        "description": {
+         "fr": "Des murmures inquiétants émanent de l’anneau, assez audibles pour être entendus, mais trop faibles pour être pleinement compris.",
+         "en": "Ominous whispers emanate from the band, loud enough to hear but too silent to fully understand."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "FINGER",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/8268560.jpg"
+      },
+      {
+       "id": 281056,
+       "nom": {
+        "fr": "Lame-phénix de la chevalière sanctifiée",
+        "en": "Sanctified Knight's Phoenixblade"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Endurance",
+          "Score de crit.",
+          "Maîtrise"
+         ],
+         "en": [
+          "Intellect",
+          "Stamina",
+          "Critical Strike",
+          "Mastery"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos sorts ont une forte chance d’entrer en résonance avec la lame et d’appeler la Lumière à l’aide. Les sorts de soin infligeront 1568 points de dégâts de rayonnement à une cible adverse proche, tandis que les sorts de dégâts rendront 3294 points de vie à une cible alliée proche."
+         ],
+         "en": [
+          "Equip: Your spells have a high chance to resonate with the blade, beseeching the Light for aid. Healing spells will smite a nearby foe for 1,568 Radiant damage, and damaging spells will heal a nearby ally for 3,294 health."
+         ]
+        },
+        "description": {
+         "fr": "« Les ténèbres n’ont aucune prise ici. » – Dame Liadrin",
+         "en": "\"Darkness has no hold here.\" - Lady Liadrin"
+        },
+        "vitesse": 2.6
+       },
+       "categorie": "arme",
+       "emplacement": "WEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Epée",
+        "en": "Sword"
+       },
+       "unique": false,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7490210.jpg"
+      },
+      {
+       "id": 281215,
+       "nom": {
+        "fr": "Tentacule de l’horreur distordue",
+        "en": "Twisted Horror's Tendril"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence",
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Intellect",
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos dégâts ont une très forte chance d’entrer en résonance avec le tentacule et de conférer Puissance dévastatrice, ce qui augmente votre score de Coup critique de 18 pendant 15 s. Cet effet peut être appliqué plusieurs fois simultanément.\r\n\r\nUne fois toutes les 5 s, votre premier coup sur une nouvelle cible vous garantit 3 cumuls de Puissance dévastatrice."
+         ],
+         "en": [
+          "Equip: Your damage has a very high chance to resonate with the tendril and grant Devastating Power, increasing your Critical Strike by 18 for 15 sec. Multiple applications may overlap.\r\n\r\nOnce every 5 sec, your first strike against a new target guarantees you 3 stacks of Devastating Power."
+         ]
+        },
+        "description": {
+         "fr": "Une profonde agressivité émane de l’appendice tranché.",
+         "en": "A deep-seated aggression emanates from the severed appendage."
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/8268563.jpg"
+      },
+      {
+       "id": 280617,
+       "nom": {
+        "fr": "Fragment de bouclier de la porte-lumière",
+        "en": "Lightbearer's Shield Fragment"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Agilité",
+          "Force"
+         ],
+         "en": [
+          "Agility",
+          "Strength"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Utiliser : Vous bénissez le sol autour de vous pendant 10 s et vous obtenez une barrière sacrée qui absorbe 484258 points de dégâts tant que vous restez à l’intérieur. Les personnages alliés qui se trouvent dans cette zone redirigent également 10 % des dégâts qu’ils subissent vers vous jusqu’à ce que la barrière tombe.\r\n\r\nValable uniquement pour les spécialisations de tank. (3 min de recharge)"
+         ],
+         "en": [
+          "Use: Bless the ground around you for 10 sec, granting you a holy barrier which absorbs the next 484,258 damage taken as long as you remain within. Allies who stand upon the ground will also redirect 10% of their incoming damage to you until the barrier falls.\r\n\r\nValid only for tank specializations. (3 Min Cooldown)"
+         ]
+        },
+        "description": {
+         "fr": "« Dans la création ou le néant. » – Dame Liadrin",
+         "en": "\"All or none.\" - Lady Liadrin"
+        },
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/8268569.jpg"
+      },
+      {
+       "id": 280799,
+       "nom": {
+        "fr": "Lu’selama, justice de la Lumière",
+        "en": "Lu'selama, Light's Justice"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Force",
+          "Endurance"
+         ],
+         "en": [
+          "Strength",
+          "Stamina"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Les dégâts que vous infligez ont une chance d’enflammer Lu’selama pendant 10 s et d’augmenter votre Hâte de 402. Pendant qu’elle brûle, les prochaines attaques ont une chance d’infliger 2525 points de dégâts de rayonnement."
+         ],
+         "en": [
+          "Equip: Your damage has a chance to ignite Lu'selama for 10 sec, granting you 402 Haste. While ablaze, further attacks have a chance to smite your target for an additional 2,525 Radiant damage."
+         ]
+        },
+        "description": null,
+        "vitesse": 3.6
+       },
+       "categorie": "arme",
+       "emplacement": "TWOHWEAPON",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Epée",
+        "en": "Sword"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/7350841.jpg"
+      },
+      {
+       "id": 280835,
+       "nom": {
+        "fr": "Cachet de l’éclipse imminente",
+        "en": "Sigil of the Impending Eclipse"
+       },
+       "qualite": "EPIC",
+       "infobulle": {
+        "niveau_base": 219,
+        "stats": {
+         "fr": [
+          "Intelligence"
+         ],
+         "en": [
+          "Intellect"
+         ]
+        },
+        "effets": {
+         "fr": [
+          "Équipé : Vos soins ont une chance de vous conférer une vision des ténèbres oppressantes. Vous tentez d’empêcher la fin pendant 15 s, ce qui augmente votre Hâte de 144, ainsi que de 1 pour chaque 1 % de points de vie manquants de votre cible."
+         ],
+         "en": [
+          "Equip: Your healing has a chance to grant you a vision of oppressive darkness. You attempt to Forestall the End for 15 sec, granting you 144 Haste plus an additional 1 Haste for every 1% health your target is missing."
+         ]
+        },
+        "description": null,
+        "vitesse": null
+       },
+       "categorie": "armure",
+       "emplacement": "TRINKET",
+       "type_armure": null,
+       "sous_type": {
+        "fr": "Divers",
+        "en": "Miscellaneous"
+       },
+       "unique": true,
+       "icone": "https://render.worldofwarcraft.com/eu/icons/56/8268562.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pieces_de_set": [
+  {
+   "id": 271477,
+   "nom": {
+    "fr": "Cuirasse de chevalier de la tombe sinistre",
+    "en": "Baleful Grave-Knight's Breastplate"
+   },
+   "qualite": "EPIC",
+   "set": 2055,
+   "classe": 6,
+   "emplacement": "CHEST",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739387.jpg"
+  },
+  {
+   "id": 271475,
+   "nom": {
+    "fr": "Poignes mortelles de chevalier de la tombe sinistre",
+    "en": "Baleful Grave-Knight's Deathgrips"
+   },
+   "qualite": "EPIC",
+   "set": 2055,
+   "classe": 6,
+   "emplacement": "HAND",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739388.jpg"
+  },
+  {
+   "id": 271474,
+   "nom": {
+    "fr": "Cabasset de chevalier de la tombe sinistre",
+    "en": "Baleful Grave-Knight's Casque"
+   },
+   "qualite": "EPIC",
+   "set": 2055,
+   "classe": 6,
+   "emplacement": "HEAD",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739389.jpg"
+  },
+  {
+   "id": 271473,
+   "nom": {
+    "fr": "Grèves de chevalier de la tombe sinistre",
+    "en": "Baleful Grave-Knight's Greaves"
+   },
+   "qualite": "EPIC",
+   "set": 2055,
+   "classe": 6,
+   "emplacement": "LEGS",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739390.jpg"
+  },
+  {
+   "id": 271472,
+   "nom": {
+    "fr": "Gibets de chevalier de la tombe sinistre",
+    "en": "Baleful Grave-Knight's Gibbets"
+   },
+   "qualite": "EPIC",
+   "set": 2055,
+   "classe": 6,
+   "emplacement": "SHOULDER",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7739391.jpg"
+  },
+  {
+   "id": 271540,
+   "nom": {
+    "fr": "Protège-cœur de traque funeste abyssale",
+    "en": "Abyssal Doomhound's Coreguard"
+   },
+   "qualite": "EPIC",
+   "set": 2056,
+   "classe": 12,
+   "emplacement": "CHEST",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679653.jpg"
+  },
+  {
+   "id": 271538,
+   "nom": {
+    "fr": "Gantelets cloutés de traque funeste abyssale",
+    "en": "Abyssal Doomhound's Studded Gauntlets"
+   },
+   "qualite": "EPIC",
+   "set": 2056,
+   "classe": 12,
+   "emplacement": "HAND",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679654.jpg"
+  },
+  {
+   "id": 271537,
+   "nom": {
+    "fr": "Regard impitoyable de traque funeste abyssale",
+    "en": "Abyssal Doomhound's Relentless Stare"
+   },
+   "qualite": "EPIC",
+   "set": 2056,
+   "classe": 12,
+   "emplacement": "HEAD",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679655.jpg"
+  },
+  {
+   "id": 271536,
+   "nom": {
+    "fr": "Jambards de traque funeste abyssale",
+    "en": "Abyssal Doomhound's Legwraps"
+   },
+   "qualite": "EPIC",
+   "set": 2056,
+   "classe": 12,
+   "emplacement": "LEGS",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679656.jpg"
+  },
+  {
+   "id": 271535,
+   "nom": {
+    "fr": "Mâchoires de traque funeste abyssale",
+    "en": "Abyssal Doomhound's Jaws"
+   },
+   "qualite": "EPIC",
+   "set": 2056,
+   "classe": 12,
+   "emplacement": "SHOULDER",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7679657.jpg"
+  },
+  {
+   "id": 271531,
+   "nom": {
+    "fr": "Grande tenue lunaire de garde-rêve énigmatique",
+    "en": "Enigmatic Dreamwatcher's Lunar Raiment"
+   },
+   "qualite": "EPIC",
+   "set": 2057,
+   "classe": 11,
+   "emplacement": "CHEST",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579166.jpg"
+  },
+  {
+   "id": 271529,
+   "nom": {
+    "fr": "Gantelets de garde-rêve énigmatique",
+    "en": "Enigmatic Dreamwatcher's Gauntlets"
+   },
+   "qualite": "EPIC",
+   "set": 2057,
+   "classe": 11,
+   "emplacement": "HAND",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579163.jpg"
+  },
+  {
+   "id": 271528,
+   "nom": {
+    "fr": "Regard somnolent de garde-rêve énigmatique",
+    "en": "Enigmatic Dreamwatcher's Somnolent Stare"
+   },
+   "qualite": "EPIC",
+   "set": 2057,
+   "classe": 11,
+   "emplacement": "HEAD",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579164.jpg"
+  },
+  {
+   "id": 271527,
+   "nom": {
+    "fr": "Jambières de garde-rêve énigmatique",
+    "en": "Enigmatic Dreamwatcher's Leggings"
+   },
+   "qualite": "EPIC",
+   "set": 2057,
+   "classe": 11,
+   "emplacement": "LEGS",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579165.jpg"
+  },
+  {
+   "id": 271526,
+   "nom": {
+    "fr": "Plumage de garde-rêve énigmatique",
+    "en": "Enigmatic Dreamwatcher's Plumage"
+   },
+   "qualite": "EPIC",
+   "set": 2057,
+   "classe": 11,
+   "emplacement": "SHOULDER",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7579167.jpg"
+  },
+  {
+   "id": 271504,
+   "nom": {
+    "fr": "Caldeira incendiaire de calamité",
+    "en": "Searing Caldera of Calamity"
+   },
+   "qualite": "EPIC",
+   "set": 2058,
+   "classe": 13,
+   "emplacement": "CHEST",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789856.jpg"
+  },
+  {
+   "id": 271502,
+   "nom": {
+    "fr": "Grandes cornes d’ébène de l’écho calamiteux",
+    "en": "Calamitous Echo's Ebon Greathorns"
+   },
+   "qualite": "EPIC",
+   "set": 2058,
+   "classe": 13,
+   "emplacement": "HAND",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789857.jpg"
+  },
+  {
+   "id": 271501,
+   "nom": {
+    "fr": "Façonne-magma de l’écho calamiteux",
+    "en": "Calamitous Echo's Magmashapers"
+   },
+   "qualite": "EPIC",
+   "set": 2058,
+   "classe": 13,
+   "emplacement": "HEAD",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789849.jpg"
+  },
+  {
+   "id": 271500,
+   "nom": {
+    "fr": "Piliers terrestres de calamité",
+    "en": "Earthen Pillars of Calamity"
+   },
+   "qualite": "EPIC",
+   "set": 2058,
+   "classe": 13,
+   "emplacement": "LEGS",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789850.jpg"
+  },
+  {
+   "id": 271499,
+   "nom": {
+    "fr": "Pics scindés de l’écho calamiteux",
+    "en": "Calamitous Echo's Sundered Peaks"
+   },
+   "qualite": "EPIC",
+   "set": 2058,
+   "classe": 13,
+   "emplacement": "SHOULDER",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7789851.jpg"
+  },
+  {
+   "id": 271495,
+   "nom": {
+    "fr": "Scutelle en plaques de la vipère en maraude",
+    "en": "Skulking Viper's Scuteplate"
+   },
+   "qualite": "EPIC",
+   "set": 2059,
+   "classe": 3,
+   "emplacement": "CHEST",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554477.jpg"
+  },
+  {
+   "id": 271493,
+   "nom": {
+    "fr": "Perce-cuir de la vipère en maraude",
+    "en": "Skulking Viper's Hidepiercers"
+   },
+   "qualite": "EPIC",
+   "set": 2059,
+   "classe": 3,
+   "emplacement": "HAND",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554478.jpg"
+  },
+  {
+   "id": 271492,
+   "nom": {
+    "fr": "Crochets suintants de la vipère en maraude",
+    "en": "Skulking Viper's Weeping Fangs"
+   },
+   "qualite": "EPIC",
+   "set": 2059,
+   "classe": 3,
+   "emplacement": "HEAD",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554479.jpg"
+  },
+  {
+   "id": 271491,
+   "nom": {
+    "fr": "Jambards annelés de la vipère en maraude",
+    "en": "Skulking Viper's Coiled Legwraps"
+   },
+   "qualite": "EPIC",
+   "set": 2059,
+   "classe": 3,
+   "emplacement": "LEGS",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7557370.jpg"
+  },
+  {
+   "id": 271490,
+   "nom": {
+    "fr": "Mâchoires de la vipère en maraude",
+    "en": "Jaws of the Skulking Viper"
+   },
+   "qualite": "EPIC",
+   "set": 2059,
+   "classe": 3,
+   "emplacement": "SHOULDER",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7554481.jpg"
+  },
+  {
+   "id": 271567,
+   "nom": {
+    "fr": "Cimier de garde tellurique primordiale",
+    "en": "Crest of the Primal Leywarden"
+   },
+   "qualite": "EPIC",
+   "set": 2060,
+   "classe": 8,
+   "emplacement": "CHEST",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807659.jpg"
+  },
+  {
+   "id": 271565,
+   "nom": {
+    "fr": "Sculpte-mana de garde tellurique primordiale",
+    "en": "Primal Leywarden's Manashapers"
+   },
+   "qualite": "EPIC",
+   "set": 2060,
+   "classe": 8,
+   "emplacement": "HAND",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807654.jpg"
+  },
+  {
+   "id": 271564,
+   "nom": {
+    "fr": "Couronne de garde tellurique primordiale",
+    "en": "Crown of the Primal Leywarden"
+   },
+   "qualite": "EPIC",
+   "set": 2060,
+   "classe": 8,
+   "emplacement": "HEAD",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807656.jpg"
+  },
+  {
+   "id": 271563,
+   "nom": {
+    "fr": "Jambards ajustés de garde tellurique primordiale",
+    "en": "Primal Leywarden's Tailored Legwraps"
+   },
+   "qualite": "EPIC",
+   "set": 2060,
+   "classe": 8,
+   "emplacement": "LEGS",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807657.jpg"
+  },
+  {
+   "id": 271562,
+   "nom": {
+    "fr": "Flux-de-mana de garde tellurique primordiale",
+    "en": "Primal Leywarden's Manaflux"
+   },
+   "qualite": "EPIC",
+   "set": 2060,
+   "classe": 8,
+   "emplacement": "SHOULDER",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7807660.jpg"
+  },
+  {
+   "id": 271522,
+   "nom": {
+    "fr": "Gi de combat du roi-singe",
+    "en": "Battle Gi of the Monkey King"
+   },
+   "qualite": "EPIC",
+   "set": 2061,
+   "classe": 10,
+   "emplacement": "CHEST",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487940.jpg"
+  },
+  {
+   "id": 271520,
+   "nom": {
+    "fr": "Poings de combat du roi-singe",
+    "en": "Monkey King's Fighting Fists"
+   },
+   "qualite": "EPIC",
+   "set": 2061,
+   "classe": 10,
+   "emplacement": "HAND",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487941.jpg"
+  },
+  {
+   "id": 271519,
+   "nom": {
+    "fr": "Visage inflexible du roi-singe",
+    "en": "Monkey King's Unyielding Visage"
+   },
+   "qualite": "EPIC",
+   "set": 2061,
+   "classe": 10,
+   "emplacement": "HEAD",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487942.jpg"
+  },
+  {
+   "id": 271518,
+   "nom": {
+    "fr": "Culotte du roi-singe",
+    "en": "Pantaloons of the Monkey King"
+   },
+   "qualite": "EPIC",
+   "set": 2061,
+   "classe": 10,
+   "emplacement": "LEGS",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487943.jpg"
+  },
+  {
+   "id": 271517,
+   "nom": {
+    "fr": "Pampilles du roi-singe",
+    "en": "Tassels of the Monkey King"
+   },
+   "qualite": "EPIC",
+   "set": 2061,
+   "classe": 10,
+   "emplacement": "SHOULDER",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7487944.jpg"
+  },
+  {
+   "id": 271468,
+   "nom": {
+    "fr": "Rempart de la flamme consacrée",
+    "en": "Bulwark of the Consecrated Flame"
+   },
+   "qualite": "EPIC",
+   "set": 2062,
+   "classe": 2,
+   "emplacement": "CHEST",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730301.jpg"
+  },
+  {
+   "id": 271466,
+   "nom": {
+    "fr": "Gantelets de la flamme consacrée",
+    "en": "Gauntlets of the Consecrated Flame"
+   },
+   "qualite": "EPIC",
+   "set": 2062,
+   "classe": 2,
+   "emplacement": "HAND",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730302.jpg"
+  },
+  {
+   "id": 271465,
+   "nom": {
+    "fr": "Heaume de guerre de la flamme consacrée",
+    "en": "Warhelm of the Consecrated Flame"
+   },
+   "qualite": "EPIC",
+   "set": 2062,
+   "classe": 2,
+   "emplacement": "HEAD",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730303.jpg"
+  },
+  {
+   "id": 271464,
+   "nom": {
+    "fr": "Grèves de la flamme consacrée",
+    "en": "Greaves of the Consecrated Flame"
+   },
+   "qualite": "EPIC",
+   "set": 2062,
+   "classe": 2,
+   "emplacement": "LEGS",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730304.jpg"
+  },
+  {
+   "id": 271463,
+   "nom": {
+    "fr": "Espauliers de la flamme consacrée",
+    "en": "Pauldrons of the Consecrated Flame"
+   },
+   "qualite": "EPIC",
+   "set": 2062,
+   "classe": 2,
+   "emplacement": "SHOULDER",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7730305.jpg"
+  },
+  {
+   "id": 271556,
+   "nom": {
+    "fr": "Poignes célestes de la pénitence cosmique",
+    "en": "Cosmic Penitent's Celestial Grips"
+   },
+   "qualite": "EPIC",
+   "set": 2063,
+   "classe": 5,
+   "emplacement": "HAND",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667308.jpg"
+  },
+  {
+   "id": 271555,
+   "nom": {
+    "fr": "Vision véritable de la pénitence cosmique",
+    "en": "Cosmic Penitent's Truesight"
+   },
+   "qualite": "EPIC",
+   "set": 2063,
+   "classe": 5,
+   "emplacement": "HEAD",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667309.jpg"
+  },
+  {
+   "id": 271554,
+   "nom": {
+    "fr": "Jambards enveloppants de la pénitence cosmique",
+    "en": "Enveloping Legwraps of the Cosmic Penitent"
+   },
+   "qualite": "EPIC",
+   "set": 2063,
+   "classe": 5,
+   "emplacement": "LEGS",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667310.jpg"
+  },
+  {
+   "id": 271558,
+   "nom": {
+    "fr": "Robe d’éclipse de la pénitence cosmique",
+    "en": "Cosmic Penitent's Eclipsing Robes"
+   },
+   "qualite": "EPIC",
+   "set": 2063,
+   "classe": 5,
+   "emplacement": "CHEST",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667311.jpg"
+  },
+  {
+   "id": 271553,
+   "nom": {
+    "fr": "Cris résonnants de la pénitence cosmique",
+    "en": "Cosmic Penitent's Echoing Screams"
+   },
+   "qualite": "EPIC",
+   "set": 2063,
+   "classe": 5,
+   "emplacement": "SHOULDER",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7667312.jpg"
+  },
+  {
+   "id": 271513,
+   "nom": {
+    "fr": "Poncho à bandes de l’occision d’élite",
+    "en": "Chosen Bloodslayer's Banded Poncho"
+   },
+   "qualite": "EPIC",
+   "set": 2064,
+   "classe": 4,
+   "emplacement": "CHEST",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678398.jpg"
+  },
+  {
+   "id": 271511,
+   "nom": {
+    "fr": "Poignes à crochets de l’occision d’élite",
+    "en": "Chosen Bloodslayer's Fanged Grips"
+   },
+   "qualite": "EPIC",
+   "set": 2064,
+   "classe": 4,
+   "emplacement": "HAND",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678399.jpg"
+  },
+  {
+   "id": 271510,
+   "nom": {
+    "fr": "Voile spirituel de l’occision d’élite",
+    "en": "Chosen Bloodslayer's Spirit Shroud"
+   },
+   "qualite": "EPIC",
+   "set": 2064,
+   "classe": 4,
+   "emplacement": "HEAD",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678400.jpg"
+  },
+  {
+   "id": 271509,
+   "nom": {
+    "fr": "Pantalon renforcé de l’occision d’élite",
+    "en": "Chosen Bloodslayer's Reinforced Pants"
+   },
+   "qualite": "EPIC",
+   "set": 2064,
+   "classe": 4,
+   "emplacement": "LEGS",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678401.jpg"
+  },
+  {
+   "id": 271508,
+   "nom": {
+    "fr": "Garde-vaudou de l’occision d’élite",
+    "en": "Chosen Bloodslayer's Voodoo Guards"
+   },
+   "qualite": "EPIC",
+   "set": 2064,
+   "classe": 4,
+   "emplacement": "SHOULDER",
+   "type_armure": "leather",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7678402.jpg"
+  },
+  {
+   "id": 271486,
+   "nom": {
+    "fr": "Grande tenue à crochets d’oracle ophidien",
+    "en": "Fanged Raiment of the Ophidian Oracle"
+   },
+   "qualite": "EPIC",
+   "set": 2065,
+   "classe": 7,
+   "emplacement": "CHEST",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705649.jpg"
+  },
+  {
+   "id": 271484,
+   "nom": {
+    "fr": "Poignes maléficiantes d’oracle ophidien",
+    "en": "Hexing Grips of the Ophidian Oracle"
+   },
+   "qualite": "EPIC",
+   "set": 2065,
+   "classe": 7,
+   "emplacement": "HAND",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705646.jpg"
+  },
+  {
+   "id": 271483,
+   "nom": {
+    "fr": "Couronne serpentine d’oracle ophidien",
+    "en": "Serpent Crown of the Ophidian Oracle"
+   },
+   "qualite": "EPIC",
+   "set": 2065,
+   "classe": 7,
+   "emplacement": "HEAD",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705647.jpg"
+  },
+  {
+   "id": 271482,
+   "nom": {
+    "fr": "Jambières d’oracle ophidien",
+    "en": "Leggings of the Ophidian Oracle"
+   },
+   "qualite": "EPIC",
+   "set": 2065,
+   "classe": 7,
+   "emplacement": "LEGS",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705648.jpg"
+  },
+  {
+   "id": 271481,
+   "nom": {
+    "fr": "Mantelet siffleur d’oracle ophidien",
+    "en": "Hissing Mantle of the Ophidian Oracle"
+   },
+   "qualite": "EPIC",
+   "set": 2065,
+   "classe": 7,
+   "emplacement": "SHOULDER",
+   "type_armure": "mail",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7705650.jpg"
+  },
+  {
+   "id": 271547,
+   "nom": {
+    "fr": "Poignes calcinées de nécrolyte damnée",
+    "en": "Damned Necrolyte's Charred Grasps"
+   },
+   "qualite": "EPIC",
+   "set": 2066,
+   "classe": 9,
+   "emplacement": "HAND",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520895.jpg"
+  },
+  {
+   "id": 271546,
+   "nom": {
+    "fr": "Crâne de nécrolyte damnée",
+    "en": "Skull of the Damned Necrolyte"
+   },
+   "qualite": "EPIC",
+   "set": 2066,
+   "classe": 9,
+   "emplacement": "HEAD",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520904.jpg"
+  },
+  {
+   "id": 271545,
+   "nom": {
+    "fr": "Liens de jambe de nécrolyte damnée",
+    "en": "Damned Necrolyte's Leg Bindings"
+   },
+   "qualite": "EPIC",
+   "set": 2066,
+   "classe": 9,
+   "emplacement": "LEGS",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520905.jpg"
+  },
+  {
+   "id": 271549,
+   "nom": {
+    "fr": "Robe cliquetante de nécrolyte damnée",
+    "en": "Damned Necrolyte's Rattling Robes"
+   },
+   "qualite": "EPIC",
+   "set": 2066,
+   "classe": 9,
+   "emplacement": "CHEST",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520906.jpg"
+  },
+  {
+   "id": 271544,
+   "nom": {
+    "fr": "Flèches de nécrolyte damnée",
+    "en": "Spires of the Damned Necrolyte"
+   },
+   "qualite": "EPIC",
+   "set": 2066,
+   "classe": 9,
+   "emplacement": "SHOULDER",
+   "type_armure": "cloth",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7520907.jpg"
+  },
+  {
+   "id": 271459,
+   "nom": {
+    "fr": "Thorax du seigneur de guerre de jade",
+    "en": "Cuirass of the Jade Warlord"
+   },
+   "qualite": "EPIC",
+   "set": 2067,
+   "classe": 1,
+   "emplacement": "CHEST",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515795.jpg"
+  },
+  {
+   "id": 271457,
+   "nom": {
+    "fr": "Gantelets ornés de joyaux du seigneur de guerre de jade",
+    "en": "Jeweled Gauntlets of the Jade Warlord"
+   },
+   "qualite": "EPIC",
+   "set": 2067,
+   "classe": 1,
+   "emplacement": "HAND",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515796.jpg"
+  },
+  {
+   "id": 271456,
+   "nom": {
+    "fr": "Cornes trempées du seigneur de guerre de jade",
+    "en": "Tempered Horns of the Jade Warlord"
+   },
+   "qualite": "EPIC",
+   "set": 2067,
+   "classe": 1,
+   "emplacement": "HEAD",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515797.jpg"
+  },
+  {
+   "id": 271455,
+   "nom": {
+    "fr": "Grèves du seigneur de guerre de jade",
+    "en": "Greaves of the Jade Warlord"
+   },
+   "qualite": "EPIC",
+   "set": 2067,
+   "classe": 1,
+   "emplacement": "LEGS",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515798.jpg"
+  },
+  {
+   "id": 271454,
+   "nom": {
+    "fr": "Espauliers déchaînés du seigneur de guerre de jade",
+    "en": "Raging Pauldrons of the Jade Warlord"
+   },
+   "qualite": "EPIC",
+   "set": 2067,
+   "classe": 1,
+   "emplacement": "SHOULDER",
+   "type_armure": "plate",
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7515799.jpg"
+  }
+ ],
+ "specialisations": [
+  {
+   "id": 250,
+   "classe": "Death Knight",
+   "spe": "Blood",
+   "nom": {
+    "fr": "Sang",
+    "en": "Blood"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135770.jpg"
+  },
+  {
+   "id": 251,
+   "classe": "Death Knight",
+   "spe": "Frost",
+   "nom": {
+    "fr": "Givre",
+    "en": "Frost"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135773.jpg"
+  },
+  {
+   "id": 252,
+   "classe": "Death Knight",
+   "spe": "Unholy",
+   "nom": {
+    "fr": "Impie",
+    "en": "Unholy"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135775.jpg"
+  },
+  {
+   "id": 1480,
+   "classe": "Demon Hunter",
+   "spe": "Devourer",
+   "nom": {
+    "fr": "Dévoration",
+    "en": "Devourer"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/7455385.jpg"
+  },
+  {
+   "id": 577,
+   "classe": "Demon Hunter",
+   "spe": "Havoc",
+   "nom": {
+    "fr": "Dévastation",
+    "en": "Havoc"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/1247264.jpg"
+  },
+  {
+   "id": 581,
+   "classe": "Demon Hunter",
+   "spe": "Vengeance",
+   "nom": {
+    "fr": "Vengeance",
+    "en": "Vengeance"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/1247265.jpg"
+  },
+  {
+   "id": 102,
+   "classe": "Druid",
+   "spe": "Balance",
+   "nom": {
+    "fr": "Équilibre",
+    "en": "Balance"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136096.jpg"
+  },
+  {
+   "id": 103,
+   "classe": "Druid",
+   "spe": "Feral",
+   "nom": {
+    "fr": "Farouche",
+    "en": "Feral"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132115.jpg"
+  },
+  {
+   "id": 104,
+   "classe": "Druid",
+   "spe": "Guardian",
+   "nom": {
+    "fr": "Gardien",
+    "en": "Guardian"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132276.jpg"
+  },
+  {
+   "id": 105,
+   "classe": "Druid",
+   "spe": "Restoration",
+   "nom": {
+    "fr": "Restauration",
+    "en": "Restoration"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136041.jpg"
+  },
+  {
+   "id": 1473,
+   "classe": "Evoker",
+   "spe": "Augmentation",
+   "nom": {
+    "fr": "Augmentation",
+    "en": "Augmentation"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/5198700.jpg"
+  },
+  {
+   "id": 1467,
+   "classe": "Evoker",
+   "spe": "Devastation",
+   "nom": {
+    "fr": "Dévastation",
+    "en": "Devastation"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/4511811.jpg"
+  },
+  {
+   "id": 1468,
+   "classe": "Evoker",
+   "spe": "Preservation",
+   "nom": {
+    "fr": "Préservation",
+    "en": "Preservation"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/4511812.jpg"
+  },
+  {
+   "id": 253,
+   "classe": "Hunter",
+   "spe": "Beast Mastery",
+   "nom": {
+    "fr": "Maîtrise des bêtes",
+    "en": "Beast Mastery"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/461112.jpg"
+  },
+  {
+   "id": 254,
+   "classe": "Hunter",
+   "spe": "Marksmanship",
+   "nom": {
+    "fr": "Précision",
+    "en": "Marksmanship"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/236179.jpg"
+  },
+  {
+   "id": 255,
+   "classe": "Hunter",
+   "spe": "Survival",
+   "nom": {
+    "fr": "Survie",
+    "en": "Survival"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/461113.jpg"
+  },
+  {
+   "id": 62,
+   "classe": "Mage",
+   "spe": "Arcane",
+   "nom": {
+    "fr": "Arcanes",
+    "en": "Arcane"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135932.jpg"
+  },
+  {
+   "id": 63,
+   "classe": "Mage",
+   "spe": "Fire",
+   "nom": {
+    "fr": "Feu",
+    "en": "Fire"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135810.jpg"
+  },
+  {
+   "id": 64,
+   "classe": "Mage",
+   "spe": "Frost",
+   "nom": {
+    "fr": "Givre",
+    "en": "Frost"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135846.jpg"
+  },
+  {
+   "id": 268,
+   "classe": "Monk",
+   "spe": "Brewmaster",
+   "nom": {
+    "fr": "Maître brasseur",
+    "en": "Brewmaster"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/608951.jpg"
+  },
+  {
+   "id": 270,
+   "classe": "Monk",
+   "spe": "Mistweaver",
+   "nom": {
+    "fr": "Tisse-brume",
+    "en": "Mistweaver"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/608952.jpg"
+  },
+  {
+   "id": 269,
+   "classe": "Monk",
+   "spe": "Windwalker",
+   "nom": {
+    "fr": "Marche-vent",
+    "en": "Windwalker"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/608953.jpg"
+  },
+  {
+   "id": 65,
+   "classe": "Paladin",
+   "spe": "Holy",
+   "nom": {
+    "fr": "Sacré",
+    "en": "Holy"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135920.jpg"
+  },
+  {
+   "id": 66,
+   "classe": "Paladin",
+   "spe": "Protection",
+   "nom": {
+    "fr": "Protection",
+    "en": "Protection"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/236264.jpg"
+  },
+  {
+   "id": 70,
+   "classe": "Paladin",
+   "spe": "Retribution",
+   "nom": {
+    "fr": "Vindicte",
+    "en": "Retribution"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135873.jpg"
+  },
+  {
+   "id": 256,
+   "classe": "Priest",
+   "spe": "Discipline",
+   "nom": {
+    "fr": "Discipline",
+    "en": "Discipline"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/135940.jpg"
+  },
+  {
+   "id": 257,
+   "classe": "Priest",
+   "spe": "Holy",
+   "nom": {
+    "fr": "Sacré",
+    "en": "Holy"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/237542.jpg"
+  },
+  {
+   "id": 258,
+   "classe": "Priest",
+   "spe": "Shadow",
+   "nom": {
+    "fr": "Ombre",
+    "en": "Shadow"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136207.jpg"
+  },
+  {
+   "id": 259,
+   "classe": "Rogue",
+   "spe": "Assassination",
+   "nom": {
+    "fr": "Assassinat",
+    "en": "Assassination"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/236270.jpg"
+  },
+  {
+   "id": 260,
+   "classe": "Rogue",
+   "spe": "Outlaw",
+   "nom": {
+    "fr": "Hors-la-loi",
+    "en": "Outlaw"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/236286.jpg"
+  },
+  {
+   "id": 261,
+   "classe": "Rogue",
+   "spe": "Subtlety",
+   "nom": {
+    "fr": "Finesse",
+    "en": "Subtlety"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132320.jpg"
+  },
+  {
+   "id": 262,
+   "classe": "Shaman",
+   "spe": "Elemental",
+   "nom": {
+    "fr": "Élémentaire",
+    "en": "Elemental"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136048.jpg"
+  },
+  {
+   "id": 263,
+   "classe": "Shaman",
+   "spe": "Enhancement",
+   "nom": {
+    "fr": "Amélioration",
+    "en": "Enhancement"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/237581.jpg"
+  },
+  {
+   "id": 264,
+   "classe": "Shaman",
+   "spe": "Restoration",
+   "nom": {
+    "fr": "Restauration",
+    "en": "Restoration"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136052.jpg"
+  },
+  {
+   "id": 265,
+   "classe": "Warlock",
+   "spe": "Affliction",
+   "nom": {
+    "fr": "Affliction",
+    "en": "Affliction"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136145.jpg"
+  },
+  {
+   "id": 266,
+   "classe": "Warlock",
+   "spe": "Demonology",
+   "nom": {
+    "fr": "Démonologie",
+    "en": "Demonology"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136172.jpg"
+  },
+  {
+   "id": 267,
+   "classe": "Warlock",
+   "spe": "Destruction",
+   "nom": {
+    "fr": "Destruction",
+    "en": "Destruction"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/136186.jpg"
+  },
+  {
+   "id": 71,
+   "classe": "Warrior",
+   "spe": "Arms",
+   "nom": {
+    "fr": "Armes",
+    "en": "Arms"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132355.jpg"
+  },
+  {
+   "id": 72,
+   "classe": "Warrior",
+   "spe": "Fury",
+   "nom": {
+    "fr": "Fureur",
+    "en": "Fury"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132347.jpg"
+  },
+  {
+   "id": 73,
+   "classe": "Warrior",
+   "spe": "Protection",
+   "nom": {
+    "fr": "Protection",
+    "en": "Protection"
+   },
+   "icone": "https://render.worldofwarcraft.com/eu/icons/56/132341.jpg"
+  }
+ ]
+}
