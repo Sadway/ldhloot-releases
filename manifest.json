@@ -1,12 +1,12 @@
 {
   "format": 1,
   "logiciel": {
-    "version": "0.1.1",
-    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.1.1/LDHLoot-Setup-0.1.1.exe",
-    "sha256": "8c56e92a1699780c6d7b8b8f528c4d706be994f6f681549711a6641f344e813e",
+    "version": "0.1.2",
+    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.1.2/LDHLoot-Setup-0.1.2.exe",
+    "sha256": "f7670d0cef5bb0586fef6b6edc2f93d45568474dad12e9585bc2060e52178fc8",
     "notes": {
-      "fr": "• Visite guidée au premier lancement, relançable depuis Paramètres > Aide (« RESET Tutorials »).\n• Fenêtre de la clé API illustrée : où la trouver sur WoW Utils, étape par étape.\n• Icône de la spé principale devant chaque joueur ; menu des joueurs avec icônes dans Par joueur.\n• Portrait du personnage dans la fiche du joueur (Par joueur).\n• Infobulle d'Actualiser : coût en points WoW Utils et points restants.\n• Paramètres : bouton RESET pour tout effacer (clé API et données), confirmé par Ctrl + clic.\n• Cette fenêtre : les nouveautés s'affichent après chaque mise à jour.",
-      "en": "• Guided tour on first launch, can be replayed from Settings > Help (\"RESET Tutorials\").\n• Illustrated API key window: where to find it on WoW Utils, step by step.\n• Main spec icon next to each player; player menu with icons in By player.\n• Character portrait in the player card (By player).\n• Refresh tooltip: cost in WoW Utils points and points left.\n• Settings: RESET button to erase everything (API key and data), confirmed with Ctrl + click.\n• This window: what's new is shown after each update."
+      "fr": "• Démarrage instantané : l'appli s'ouvre sur les dernières données connues, puis se met à jour en arrière-plan.\n• Bonus roll : une icône de dés remplace le texte pour les joueurs concernés (texte au survol).\n• Fenêtre « Nouvelle version disponible » : une nouveauté par ligne.",
+      "en": "• Instant start: the app opens on the latest known data, then refreshes in the background.\n• Bonus roll: a dice icon replaces the text for the players concerned (text on hover).\n• \"New version available\" window: one change per line."
     }
   },
   "donnees": {
