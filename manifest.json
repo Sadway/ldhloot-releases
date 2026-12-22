@@ -1,19 +1,19 @@
 {
   "format": 1,
   "logiciel": {
-    "version": "0.1.2",
-    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.1.2/LDHLoot-Setup-0.1.2.exe",
-    "sha256": "f7670d0cef5bb0586fef6b6edc2f93d45568474dad12e9585bc2060e52178fc8",
+    "version": "0.1.3",
+    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.1.3/LDHLoot-Setup-0.1.3.exe",
+    "sha256": "4392ca02fe71863e84679550c7273ae73c3b3475f19b1001bde26a1c29804026",
     "notes": {
-      "fr": "• Démarrage instantané : l'appli s'ouvre sur les dernières données connues, puis se met à jour en arrière-plan.\n• Bonus roll : une icône de dés remplace le texte pour les joueurs concernés (texte au survol).\n• Fenêtre « Nouvelle version disponible » : une nouveauté par ligne.",
-      "en": "• Instant start: the app opens on the latest known data, then refreshes in the background.\n• Bonus roll: a dice icon replaces the text for the players concerned (text on hover).\n• \"New version available\" window: one change per line."
+      "fr": "• Une seule fenêtre à la fois : relancer LDH Loot ramène la fenêtre déjà ouverte, pour ne jamais perdre d'attributions pendant une soirée.\n• Journal d'erreurs : en cas de bug, Paramètres > Aide > « Ouvrir le journal d'erreurs » montre le fichier à envoyer. Il ne contient pas votre clé API.\n• Icône du jeu à côté du texte « Venomstone ».",
+      "en": "• One window at a time: starting LDH Loot again brings back the open window, so awards are never lost during a raid night.\n• Error log: if something goes wrong, Settings > Help > \"Open the error log\" shows the file to send. It does not contain your API key.\n• Game icon next to the \"Venomstone\" text."
     }
   },
   "donnees": {
     "tier": {
-      "version": "2026-12-20T22:10:43Z",
+      "version": "2026-12-21T21:30:04Z",
       "url": "https://raw.githubusercontent.com/Sadway/ldhloot-releases/main/donnees/tier.json",
-      "sha256": "45ae74d6213560615d92a196833a74dd1d35873ee5c0c92f32132ec034611660"
+      "sha256": "0a9cc5a410723922268845422061bb5fc278d3c0c118d83d37b010a88b86b3dc"
     },
     "regles": {
       "version": "2026-12-20",
