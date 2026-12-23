@@ -1,12 +1,12 @@
 {
   "format": 1,
   "logiciel": {
-    "version": "0.2.1",
-    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.2.1/LDHLoot-Setup-0.2.1.exe",
-    "sha256": "f4605952dd11291f77c0c3e5b20bf7517b55b769c8995fe864055212d9ae6546",
+    "version": "0.2.2",
+    "installateur": "https://github.com/Sadway/ldhloot-releases/releases/download/v0.2.2/LDHLoot-Setup-0.2.2.exe",
+    "sha256": "3dff2d88ad26baf48c2ff3f02203d9aff48385009d3267d805ee883affad250a",
     "notes": {
-      "fr": "• Par boss : la valeur attendue de chaque objet s'affiche en vert, et les objets qui n'améliorent plus personne sont grisés, en bas de la liste.\n• Par boss : cliquez n'importe où sur la ligne d'un objet pour l'ouvrir ou le fermer.\n• Onglet Data : les données Warcraft Logs et les guides BiS se mettent à jour tout seuls au démarrage, sans réinstaller.\n• Si l'historique de loot est illisible, un message prévient que les scores ne tiennent pas compte du loot déjà reçu.",
-      "en": "• By boss: each item's expected value is shown in green, and items that no longer upgrade anyone are greyed out, at the bottom of the list.\n• By boss: click anywhere on an item's row to open or close it.\n• Data tab: Warcraft Logs data and BiS guides now update by themselves at startup, with no reinstall.\n• If the loot history cannot be read, a message warns that scores ignore loot already received."
+      "fr": "• Guide d'utilisation : un bouton l'ouvre en PDF, en français ou en anglais selon la langue choisie (Paramètres > Aide).\n• Changelog : un bouton en haut des Paramètres montre les notes de toutes les versions, directement dans le logiciel.\n• Onglet Data : dans le menu des spés, chaque classe a sa couleur du jeu.\n• Live loot : le niveau des objets à cocher et leur infobulle suivent toujours la difficulté de la soirée.\n• Changer très vite de difficulté, de joueur ou de spé n'affiche plus les données du choix précédent.\n• L'appli s'affiche tout de suite, sans attendre la recherche de mises à jour, et le message « Onglet Data mis à jour » reste visible.\n• Paramètres : changer de thème n'efface plus ce que vous étiez en train de modifier.\n• Par joueur et Sims : le tableau ne dépasse plus d'une petite fenêtre.\n• Onglet Data : l'étiquette « Essai » est retirée.",
+      "en": "• User guide: a button opens it as a PDF, in French or English depending on the chosen language (Settings > Help).\n• Changelog: a button at the top of the Settings shows the notes for all versions, right in the app.\n• Data tab: in the spec menu, each class has its in-game color.\n• Live loot: the level of the items to tick and their tooltip always follow the raid night's difficulty.\n• Switching difficulty, player or spec very quickly no longer shows the data of the previous choice.\n• The app shows up right away, without waiting for the update check, and the \"Data tab updated\" message stays visible.\n• Settings: switching theme no longer erases what you were changing.\n• By player and Sims: the table no longer overflows a small window.\n• Data tab: the \"Trial\" label is gone."
     }
   },
   "donnees": {
