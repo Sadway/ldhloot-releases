@@ -19,6 +19,11 @@
       "version": "2026-12-20",
       "url": "https://raw.githubusercontent.com/Sadway/ldhloot-releases/main/donnees/regles.json",
       "sha256": "7c6be237986db4b2aa6fd6ada3d53c8a1f940e3eb05b5d3fb9521e5b31e76150"
+    },
+    "guides": {
+      "version": "2026-12-23T16:37:43Z",
+      "url": "https://raw.githubusercontent.com/Sadway/ldhloot-releases/main/donnees/guides.json",
+      "sha256": "8815b164b58fdb416808305e8509fbcb6215d762f3aa2c8cf3acbe5647362caf"
     }
   }
 }
